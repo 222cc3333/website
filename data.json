@@ -15,7 +15,7 @@
   "products": [
     {
       "id": "p1",
-      "name": "1234",
+      "name": "陈小意",
       "cat": "american",
       "isNew": false,
       "isSale": false,
@@ -260,5 +260,5 @@
       ]
     }
   ],
-  "updatedAt": 1797181662163
+  "updatedAt": 1797182860609
 }
