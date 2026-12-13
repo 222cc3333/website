@@ -1,9 +1,9 @@
 {
   "version": 1,
   "shop": {
-    "name": "拾光灯饰",
-    "en": "SHIGUANG LIGHTING",
-    "city": "浙江金华",
+    "name": "盛阳灯具",
+    "en": "SHENGYANG",
+    "city": "甘肃兰州",
     "tagline": "把光，布置成家的样子",
     "phone": "0579-8888 6666",
     "wechat": "shiguang-lighting",
@@ -15,7 +15,7 @@
   "products": [
     {
       "id": "p1",
-      "name": "庄园 · 全铜八头布罩吊灯",
+      "name": "1234",
       "cat": "american",
       "isNew": false,
       "isSale": false,
@@ -260,5 +260,5 @@
       ]
     }
   ],
-  "updatedAt": 1797181559066
+  "updatedAt": 1797181662163
 }
