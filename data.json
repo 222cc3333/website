@@ -14,9 +14,9 @@
   },
   "products": [
     {
-      "id": "p1797232898687_0",
-      "name": "8003/1100长方",
-      "cat": "other",
+      "id": "p1797233531730_0",
+      "name": "ASML-8003/1100长方",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3995,
@@ -36,9 +36,9 @@
       ]
     },
     {
-      "id": "p1797232898687_1",
-      "name": "8003/500圆",
-      "cat": "other",
+      "id": "p1797233531730_1",
+      "name": "ASML-8003/500圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1595,
@@ -58,9 +58,9 @@
       ]
     },
     {
-      "id": "p1797232898687_2",
-      "name": "8003/600圆",
-      "cat": "other",
+      "id": "p1797233531730_2",
+      "name": "ASML-8003/600圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2155,
@@ -80,9 +80,9 @@
       ]
     },
     {
-      "id": "p1797232898687_3",
-      "name": "8003/1200椭圆餐吊",
-      "cat": "other",
+      "id": "p1797233531730_3",
+      "name": "ASML-8003/1200椭圆餐吊",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2715,
@@ -102,9 +102,9 @@
       ]
     },
     {
-      "id": "p1797232898687_4",
-      "name": "20223/1200长餐吊",
-      "cat": "other",
+      "id": "p1797233531730_4",
+      "name": "ASML-20223/1200长餐吊",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2875,
@@ -124,9 +124,9 @@
       ]
     },
     {
-      "id": "p1797232898687_5",
-      "name": "20223/1500长餐吊",
-      "cat": "other",
+      "id": "p1797233531731_5",
+      "name": "ASML-20223/1500长餐吊",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3595,
@@ -146,9 +146,9 @@
       ]
     },
     {
-      "id": "p1797232898687_6",
-      "name": "20228/1200长餐吊",
-      "cat": "other",
+      "id": "p1797233531731_6",
+      "name": "ASML-20228/1200长餐吊",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2990,
@@ -170,9 +170,9 @@
       ]
     },
     {
-      "id": "p1797232898687_7",
-      "name": "20225/1500长餐吊",
-      "cat": "other",
+      "id": "p1797233531731_7",
+      "name": "ASML-20225/1500长餐吊",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3115,
@@ -194,9 +194,9 @@
       ]
     },
     {
-      "id": "p1797232898687_8",
-      "name": "2307/400",
-      "cat": "other",
+      "id": "p1797233531731_8",
+      "name": "ASML-2307/400",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1675,
@@ -216,9 +216,9 @@
       ]
     },
     {
-      "id": "p1797232898687_9",
-      "name": "2307/500",
-      "cat": "other",
+      "id": "p1797233531731_9",
+      "name": "ASML-2307/500",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2315,
@@ -238,9 +238,9 @@
       ]
     },
     {
-      "id": "p1797232898687_10",
-      "name": "2307/600",
-      "cat": "other",
+      "id": "p1797233531731_10",
+      "name": "ASML-2307/600",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2715,
@@ -260,9 +260,9 @@
       ]
     },
     {
-      "id": "p1797232898687_11",
-      "name": "8012/1100长方",
-      "cat": "other",
+      "id": "p1797233531731_11",
+      "name": "ASML-8012/1100长方",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4475,
@@ -282,9 +282,9 @@
       ]
     },
     {
-      "id": "p1797232898687_12",
-      "name": "8012/400圆",
-      "cat": "other",
+      "id": "p1797233531731_12",
+      "name": "ASML-8012/400圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1595,
@@ -304,9 +304,9 @@
       ]
     },
     {
-      "id": "p1797232898687_13",
-      "name": "8012/500圆",
-      "cat": "other",
+      "id": "p1797233531731_13",
+      "name": "ASML-8012/500圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1915,
@@ -326,9 +326,9 @@
       ]
     },
     {
-      "id": "p1797232898687_14",
-      "name": "8012/600圆",
-      "cat": "other",
+      "id": "p1797233531731_14",
+      "name": "ASML-8012/600圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2395,
@@ -348,9 +348,9 @@
       ]
     },
     {
-      "id": "p1797232898687_15",
-      "name": "8012/800圆",
-      "cat": "other",
+      "id": "p1797233531731_15",
+      "name": "ASML-8012/800圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3755,
@@ -370,9 +370,9 @@
       ]
     },
     {
-      "id": "p1797232898687_16",
-      "name": "8012/1130椭圆餐吊",
-      "cat": "other",
+      "id": "p1797233531731_16",
+      "name": "ASML-8012/1130椭圆餐吊",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3115,
@@ -392,9 +392,9 @@
       ]
     },
     {
-      "id": "p1797232898687_17",
-      "name": "B2032条纹/蓝条纹",
-      "cat": "other",
+      "id": "p1797233531731_17",
+      "name": "ASML-B2032条纹/蓝条纹",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 950,
@@ -414,9 +414,9 @@
       ]
     },
     {
-      "id": "p1797232898687_18",
-      "name": "2546/1100长方",
-      "cat": "other",
+      "id": "p1797233531731_18",
+      "name": "ASML-2546/1100长方",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3988,
@@ -436,9 +436,9 @@
       ]
     },
     {
-      "id": "p1797232898687_19",
-      "name": "2546/400圆",
-      "cat": "other",
+      "id": "p1797233531731_19",
+      "name": "ASML-2546/400圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1472,
@@ -458,9 +458,9 @@
       ]
     },
     {
-      "id": "p1797232898687_20",
-      "name": "2546/500圆",
-      "cat": "other",
+      "id": "p1797233531731_20",
+      "name": "ASML-2546/500圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1842,
@@ -480,9 +480,9 @@
       ]
     },
     {
-      "id": "p1797232898687_21",
-      "name": "2546/600圆",
-      "cat": "other",
+      "id": "p1797233531731_21",
+      "name": "ASML-2546/600圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2212,
@@ -502,9 +502,9 @@
       ]
     },
     {
-      "id": "p1797232898687_22",
-      "name": "2546/1200椭圆餐吊",
-      "cat": "other",
+      "id": "p1797233531731_22",
+      "name": "ASML-2546/1200椭圆餐吊",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2980,
@@ -524,9 +524,9 @@
       ]
     },
     {
-      "id": "p1797232898687_23",
-      "name": "玲珑/500圆 繁星",
-      "cat": "other",
+      "id": "p1797233531731_23",
+      "name": "ASML-玲珑/500圆 繁星",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2155,
@@ -546,9 +546,9 @@
       ]
     },
     {
-      "id": "p1797232898687_24",
-      "name": "玲珑/500圆 丝绸",
-      "cat": "other",
+      "id": "p1797233531731_24",
+      "name": "ASML-玲珑/500圆 丝绸",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2155,
@@ -568,9 +568,9 @@
       ]
     },
     {
-      "id": "p1797232898687_25",
-      "name": "玲珑/1100长方",
-      "cat": "other",
+      "id": "p1797233531731_25",
+      "name": "ASML-玲珑/1100长方",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4795,
@@ -590,9 +590,9 @@
       ]
     },
     {
-      "id": "p1797232898687_26",
-      "name": "B2035/胡桃木",
-      "cat": "other",
+      "id": "p1797233531731_26",
+      "name": "ASML-B2035/胡桃木",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1100,
@@ -612,9 +612,9 @@
       ]
     },
     {
-      "id": "p1797232898687_27",
-      "name": "2545/1100长方",
-      "cat": "other",
+      "id": "p1797233531731_27",
+      "name": "ASML-2545/1100长方",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4795,
@@ -634,9 +634,9 @@
       ]
     },
     {
-      "id": "p1797232898687_28",
-      "name": "2545/400圆",
-      "cat": "other",
+      "id": "p1797233531731_28",
+      "name": "ASML-2545/400圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1675,
@@ -656,9 +656,9 @@
       ]
     },
     {
-      "id": "p1797232898687_29",
-      "name": "2545/500圆",
-      "cat": "other",
+      "id": "p1797233531731_29",
+      "name": "ASML-2545/500圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2235,
@@ -678,9 +678,9 @@
       ]
     },
     {
-      "id": "p1797232898687_30",
-      "name": "2545/600圆",
-      "cat": "other",
+      "id": "p1797233531731_30",
+      "name": "ASML-2545/600圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2555,
@@ -700,9 +700,9 @@
       ]
     },
     {
-      "id": "p1797232898687_31",
-      "name": "2560/320",
-      "cat": "other",
+      "id": "p1797233531731_31",
+      "name": "ASML-2560/320",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1115,
@@ -722,9 +722,9 @@
       ]
     },
     {
-      "id": "p1797232898687_32",
-      "name": "2560/420",
-      "cat": "other",
+      "id": "p1797233531731_32",
+      "name": "ASML-2560/420",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1355,
@@ -744,9 +744,9 @@
       ]
     },
     {
-      "id": "p1797232898687_33",
-      "name": "2560/520",
-      "cat": "other",
+      "id": "p1797233531731_33",
+      "name": "ASML-2560/520",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1595,
@@ -766,9 +766,9 @@
       ]
     },
     {
-      "id": "p1797232898687_34",
-      "name": "2556/400",
-      "cat": "other",
+      "id": "p1797233531731_34",
+      "name": "ASML-2556/400",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1355,
@@ -788,9 +788,9 @@
       ]
     },
     {
-      "id": "p1797232898687_35",
-      "name": "2556/500",
-      "cat": "other",
+      "id": "p1797233531731_35",
+      "name": "ASML-2556/500",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1595,
@@ -810,9 +810,9 @@
       ]
     },
     {
-      "id": "p1797232898687_36",
-      "name": "2556/600",
-      "cat": "other",
+      "id": "p1797233531731_36",
+      "name": "ASML-2556/600",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2075,
@@ -832,9 +832,9 @@
       ]
     },
     {
-      "id": "p1797232898687_37",
-      "name": "2555/430",
-      "cat": "other",
+      "id": "p1797233531731_37",
+      "name": "ASML-2555/430",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1915,
@@ -854,9 +854,9 @@
       ]
     },
     {
-      "id": "p1797232898687_38",
-      "name": "2555/530",
-      "cat": "other",
+      "id": "p1797233531731_38",
+      "name": "ASML-2555/530",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2235,
@@ -876,9 +876,9 @@
       ]
     },
     {
-      "id": "p1797232898687_39",
-      "name": "2555/630",
-      "cat": "other",
+      "id": "p1797233531731_39",
+      "name": "ASML-2555/630",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2555,
@@ -898,9 +898,9 @@
       ]
     },
     {
-      "id": "p1797232898687_40",
-      "name": "2474/单吊",
-      "cat": "other",
+      "id": "p1797233531731_40",
+      "name": "ASML-2474/单吊",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1355,
@@ -920,9 +920,9 @@
       ]
     },
     {
-      "id": "p1797232898687_41",
-      "name": "2471/单吊胡桃木",
-      "cat": "other",
+      "id": "p1797233531731_41",
+      "name": "ASML-2471/单吊胡桃木",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1515,
@@ -942,9 +942,9 @@
       ]
     },
     {
-      "id": "p1797232898687_42",
-      "name": "2522/450蛋形",
-      "cat": "other",
+      "id": "p1797233531731_42",
+      "name": "ASML-2522/450蛋形",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1435,
@@ -964,9 +964,9 @@
       ]
     },
     {
-      "id": "p1797232898687_43",
-      "name": "2522/550蛋形",
-      "cat": "other",
+      "id": "p1797233531731_43",
+      "name": "ASML-2522/550蛋形",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1835,
@@ -986,9 +986,9 @@
       ]
     },
     {
-      "id": "p1797232898687_44",
-      "name": "2522/650蛋形",
-      "cat": "other",
+      "id": "p1797233531731_44",
+      "name": "ASML-2522/650蛋形",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2075,
@@ -1008,9 +1008,9 @@
       ]
     },
     {
-      "id": "p1797232898687_45",
-      "name": "B2039/600壁灯",
-      "cat": "other",
+      "id": "p1797233531731_45",
+      "name": "ASML-B2039/600壁灯",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1595,
@@ -1030,9 +1030,9 @@
       ]
     },
     {
-      "id": "p1797232898687_46",
-      "name": "B2039/800壁灯",
-      "cat": "other",
+      "id": "p1797233531731_46",
+      "name": "ASML-B2039/800壁灯",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2315,
@@ -1052,9 +1052,9 @@
       ]
     },
     {
-      "id": "p1797232898687_47",
-      "name": "2085/500",
-      "cat": "other",
+      "id": "p1797233531731_47",
+      "name": "ASML-2085/500",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1960,
@@ -1074,9 +1074,9 @@
       ]
     },
     {
-      "id": "p1797232898687_48",
-      "name": "云朵/420白",
-      "cat": "other",
+      "id": "p1797233531731_48",
+      "name": "ASML-云朵/420白",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1080,
@@ -1096,9 +1096,9 @@
       ]
     },
     {
-      "id": "p1797232898687_49",
-      "name": "云朵/520白",
-      "cat": "other",
+      "id": "p1797233531731_49",
+      "name": "ASML-云朵/520白",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1590,
@@ -1118,9 +1118,9 @@
       ]
     },
     {
-      "id": "p1797232898687_50",
-      "name": "云朵/420胡桃木",
-      "cat": "other",
+      "id": "p1797233531731_50",
+      "name": "ASML-云朵/420胡桃木",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1190,
@@ -1140,9 +1140,9 @@
       ]
     },
     {
-      "id": "p1797232898687_51",
-      "name": "云朵/520胡桃木",
-      "cat": "other",
+      "id": "p1797233531731_51",
+      "name": "ASML-云朵/520胡桃木",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1690,
@@ -1162,9 +1162,9 @@
       ]
     },
     {
-      "id": "p1797232898687_52",
-      "name": "2081/400",
-      "cat": "other",
+      "id": "p1797233531731_52",
+      "name": "ASML-2081/400",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 990,
@@ -1184,9 +1184,9 @@
       ]
     },
     {
-      "id": "p1797232898687_53",
-      "name": "2081/500",
-      "cat": "other",
+      "id": "p1797233531731_53",
+      "name": "ASML-2081/500",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1290,
@@ -1206,9 +1206,9 @@
       ]
     },
     {
-      "id": "p1797232898687_54",
-      "name": "2083/300",
-      "cat": "other",
+      "id": "p1797233531731_54",
+      "name": "ASML-2083/300",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 590,
@@ -1228,9 +1228,9 @@
       ]
     },
     {
-      "id": "p1797232898687_55",
-      "name": "2083/400",
-      "cat": "other",
+      "id": "p1797233531731_55",
+      "name": "ASML-2083/400",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 870,
@@ -1250,9 +1250,9 @@
       ]
     },
     {
-      "id": "p1797232898687_56",
-      "name": "2083/500",
-      "cat": "other",
+      "id": "p1797233531731_56",
+      "name": "ASML-2083/500",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1090,
@@ -1272,9 +1272,9 @@
       ]
     },
     {
-      "id": "p1797232898687_57",
-      "name": "2161/500 灰",
-      "cat": "other",
+      "id": "p1797233531731_57",
+      "name": "ASML-2161/500 灰",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 950,
@@ -1294,9 +1294,9 @@
       ]
     },
     {
-      "id": "p1797232898687_58",
-      "name": "2161/500 白",
-      "cat": "other",
+      "id": "p1797233531731_58",
+      "name": "ASML-2161/500 白",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 950,
@@ -1316,9 +1316,9 @@
       ]
     },
     {
-      "id": "p1797232898687_59",
-      "name": "2161/500 金",
-      "cat": "other",
+      "id": "p1797233531731_59",
+      "name": "ASML-2161/500 金",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 950,
@@ -1338,9 +1338,9 @@
       ]
     },
     {
-      "id": "p1797232898687_60",
-      "name": "6628/1100长方",
-      "cat": "other",
+      "id": "p1797233531731_60",
+      "name": "ASML-6628/1100长方",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3995,
@@ -1360,9 +1360,9 @@
       ]
     },
     {
-      "id": "p1797232898687_61",
-      "name": "6628/400圆",
-      "cat": "other",
+      "id": "p1797233531731_61",
+      "name": "ASML-6628/400圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1435,
@@ -1382,9 +1382,9 @@
       ]
     },
     {
-      "id": "p1797232898687_62",
-      "name": "6628/500圆",
-      "cat": "other",
+      "id": "p1797233531731_62",
+      "name": "ASML-6628/500圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1915,
@@ -1404,9 +1404,9 @@
       ]
     },
     {
-      "id": "p1797232898687_63",
-      "name": "6628/600圆",
-      "cat": "other",
+      "id": "p1797233531731_63",
+      "name": "ASML-6628/600圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2315,
@@ -1426,9 +1426,9 @@
       ]
     },
     {
-      "id": "p1797232898687_64",
-      "name": "8016/500吸 金箔",
-      "cat": "other",
+      "id": "p1797233531731_64",
+      "name": "ASML-8016/500吸 金箔",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2075,
@@ -1448,9 +1448,9 @@
       ]
     },
     {
-      "id": "p1797232898687_65",
-      "name": "8016/500吸 丝绸",
-      "cat": "other",
+      "id": "p1797233531731_65",
+      "name": "ASML-8016/500吸 丝绸",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2075,
@@ -1470,9 +1470,9 @@
       ]
     },
     {
-      "id": "p1797232898687_66",
-      "name": "8016/500吸 竹叶",
-      "cat": "other",
+      "id": "p1797233531731_66",
+      "name": "ASML-8016/500吸 竹叶",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2075,
@@ -1492,9 +1492,9 @@
       ]
     },
     {
-      "id": "p1797232898687_67",
-      "name": "2266/300杏 新",
-      "cat": "other",
+      "id": "p1797233531731_67",
+      "name": "ASML-2266/300杏 新",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1115,
@@ -1514,9 +1514,9 @@
       ]
     },
     {
-      "id": "p1797232898687_68",
-      "name": "2266/400杏 新",
-      "cat": "other",
+      "id": "p1797233531731_68",
+      "name": "ASML-2266/400杏 新",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1515,
@@ -1536,9 +1536,9 @@
       ]
     },
     {
-      "id": "p1797232898687_69",
-      "name": "2266/500杏 新",
-      "cat": "other",
+      "id": "p1797233531731_69",
+      "name": "ASML-2266/500杏 新",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1995,
@@ -1558,9 +1558,9 @@
       ]
     },
     {
-      "id": "p1797232898687_70",
-      "name": "2266/400黑 新",
-      "cat": "other",
+      "id": "p1797233531731_70",
+      "name": "ASML-2266/400黑 新",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1515,
@@ -1580,9 +1580,9 @@
       ]
     },
     {
-      "id": "p1797232898687_71",
-      "name": "2266/500黑 新",
-      "cat": "other",
+      "id": "p1797233531731_71",
+      "name": "ASML-2266/500黑 新",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1995,
@@ -1602,9 +1602,9 @@
       ]
     },
     {
-      "id": "p1797232898687_72",
-      "name": "2216/430 铬/杏",
-      "cat": "other",
+      "id": "p1797233531731_72",
+      "name": "ASML-2216/430 铬/杏",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1515,
@@ -1624,9 +1624,9 @@
       ]
     },
     {
-      "id": "p1797232898687_73",
-      "name": "2216/550 铬/杏",
-      "cat": "other",
+      "id": "p1797233531731_73",
+      "name": "ASML-2216/550 铬/杏",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1995,
@@ -1646,9 +1646,9 @@
       ]
     },
     {
-      "id": "p1797232898687_74",
-      "name": "2232/1400长方",
-      "cat": "other",
+      "id": "p1797233531731_74",
+      "name": "ASML-2232/1400长方",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 6715,
@@ -1668,9 +1668,9 @@
       ]
     },
     {
-      "id": "p1797232898687_75",
-      "name": "2232/1100长方",
-      "cat": "other",
+      "id": "p1797233531731_75",
+      "name": "ASML-2232/1100长方",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4315,
@@ -1690,9 +1690,9 @@
       ]
     },
     {
-      "id": "p1797232898687_76",
-      "name": "2232/500圆",
-      "cat": "other",
+      "id": "p1797233531731_76",
+      "name": "ASML-2232/500圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1755,
@@ -1712,9 +1712,9 @@
       ]
     },
     {
-      "id": "p1797232898687_77",
-      "name": "2232/600圆",
-      "cat": "other",
+      "id": "p1797233531731_77",
+      "name": "ASML-2232/600圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2155,
@@ -1734,9 +1734,9 @@
       ]
     },
     {
-      "id": "p1797232898687_78",
-      "name": "9057/260胡桃木",
-      "cat": "other",
+      "id": "p1797233531731_78",
+      "name": "ASML-9057/260胡桃木",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 885,
@@ -1756,9 +1756,9 @@
       ]
     },
     {
-      "id": "p1797232898687_79",
-      "name": "8011/1100长方",
-      "cat": "other",
+      "id": "p1797233531731_79",
+      "name": "ASML-8011/1100长方",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4795,
@@ -1778,9 +1778,9 @@
       ]
     },
     {
-      "id": "p1797232898687_80",
-      "name": "8011/400圆",
-      "cat": "other",
+      "id": "p1797233531731_80",
+      "name": "ASML-8011/400圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1755,
@@ -1800,9 +1800,9 @@
       ]
     },
     {
-      "id": "p1797232898687_81",
-      "name": "8011/500圆",
-      "cat": "other",
+      "id": "p1797233531731_81",
+      "name": "ASML-8011/500圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2315,
@@ -1822,9 +1822,9 @@
       ]
     },
     {
-      "id": "p1797232898687_82",
-      "name": "8011/600圆",
-      "cat": "other",
+      "id": "p1797233531731_82",
+      "name": "ASML-8011/600圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2715,
@@ -1844,9 +1844,9 @@
       ]
     },
     {
-      "id": "p1797232898687_83",
-      "name": "8028/1100长方",
-      "cat": "other",
+      "id": "p1797233531731_83",
+      "name": "ASML-8028/1100长方",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 5595,
@@ -1867,9 +1867,9 @@
       ]
     },
     {
-      "id": "p1797232898687_84",
-      "name": "8028/1200长餐吊",
-      "cat": "other",
+      "id": "p1797233531731_84",
+      "name": "ASML-8028/1200长餐吊",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3995,
@@ -1889,9 +1889,9 @@
       ]
     },
     {
-      "id": "p1797232898687_85",
-      "name": "8029/500圆",
-      "cat": "other",
+      "id": "p1797233531731_85",
+      "name": "ASML-8029/500圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2475,
@@ -1912,9 +1912,9 @@
       ]
     },
     {
-      "id": "p1797232898687_86",
-      "name": "8029/600圆",
-      "cat": "other",
+      "id": "p1797233531731_86",
+      "name": "ASML-8029/600圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2955,
@@ -1935,9 +1935,9 @@
       ]
     },
     {
-      "id": "p1797232898687_87",
-      "name": "8029/500单吊",
-      "cat": "other",
+      "id": "p1797233531731_87",
+      "name": "ASML-8029/500单吊",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2635,
@@ -1958,9 +1958,9 @@
       ]
     },
     {
-      "id": "p1797232898687_88",
-      "name": "8028/600单吊",
-      "cat": "other",
+      "id": "p1797233531731_88",
+      "name": "ASML-8028/600单吊",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3195,
@@ -1981,9 +1981,9 @@
       ]
     },
     {
-      "id": "p1797232898687_89",
-      "name": "8027/1100长方",
-      "cat": "other",
+      "id": "p1797233531731_89",
+      "name": "ASML-8027/1100长方",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4635,
@@ -2004,9 +2004,9 @@
       ]
     },
     {
-      "id": "p1797232898687_90",
-      "name": "8027/1150长餐吊",
-      "cat": "other",
+      "id": "p1797233531731_90",
+      "name": "ASML-8027/1150长餐吊",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2955,
@@ -2027,9 +2027,9 @@
       ]
     },
     {
-      "id": "p1797232898687_91",
-      "name": "8027/400圆",
-      "cat": "other",
+      "id": "p1797233531731_91",
+      "name": "ASML-8027/400圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1915,
@@ -2049,9 +2049,9 @@
       ]
     },
     {
-      "id": "p1797232898687_92",
-      "name": "8027/500圆",
-      "cat": "other",
+      "id": "p1797233531731_92",
+      "name": "ASML-8027/500圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2395,
@@ -2072,9 +2072,9 @@
       ]
     },
     {
-      "id": "p1797232898687_93",
-      "name": "8027/600圆",
-      "cat": "other",
+      "id": "p1797233531731_93",
+      "name": "ASML-8027/600圆",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2875,
@@ -2095,9 +2095,9 @@
       ]
     },
     {
-      "id": "p1797232898687_94",
-      "name": "2579/500",
-      "cat": "other",
+      "id": "p1797233531731_94",
+      "name": "ASML-2579/500",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1435,
@@ -2117,9 +2117,9 @@
       ]
     },
     {
-      "id": "p1797232898687_95",
-      "name": "2580/500",
-      "cat": "other",
+      "id": "p1797233531731_95",
+      "name": "ASML-2580/500",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1435,
@@ -2139,9 +2139,9 @@
       ]
     },
     {
-      "id": "p1797232898687_96",
-      "name": "2581/500",
-      "cat": "other",
+      "id": "p1797233531731_96",
+      "name": "ASML-2581/500",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1435,
@@ -2161,9 +2161,9 @@
       ]
     },
     {
-      "id": "p1797232898687_97",
-      "name": "2585/500",
-      "cat": "other",
+      "id": "p1797233531731_97",
+      "name": "ASML-2585/500",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1675,
@@ -2183,9 +2183,9 @@
       ]
     },
     {
-      "id": "p1797232898687_98",
-      "name": "2586/500",
-      "cat": "other",
+      "id": "p1797233531731_98",
+      "name": "ASML-2586/500",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1675,
@@ -2205,9 +2205,9 @@
       ]
     },
     {
-      "id": "p1797232898687_99",
-      "name": "2587/500",
-      "cat": "other",
+      "id": "p1797233531731_99",
+      "name": "ASML-2587/500",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1675,
@@ -2227,9 +2227,9 @@
       ]
     },
     {
-      "id": "p1797232898687_100",
-      "name": "20229/1200长餐吊",
-      "cat": "other",
+      "id": "p1797233531731_100",
+      "name": "ASML-20229/1200长餐吊",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4235,
@@ -2249,9 +2249,9 @@
       ]
     },
     {
-      "id": "p1797232898687_101",
-      "name": "20229/1500长餐吊",
-      "cat": "other",
+      "id": "p1797233531731_101",
+      "name": "ASML-20229/1500长餐吊",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4795,
@@ -2271,9 +2271,9 @@
       ]
     },
     {
-      "id": "p1797232898687_102",
-      "name": "20230/1200长餐吊",
-      "cat": "other",
+      "id": "p1797233531731_102",
+      "name": "ASML-20230/1200长餐吊",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3995,
@@ -2293,9 +2293,9 @@
       ]
     },
     {
-      "id": "p1797232898687_103",
-      "name": "20230/1500长餐吊",
-      "cat": "other",
+      "id": "p1797233531731_103",
+      "name": "ASML-20230/1500长餐吊",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4795,
@@ -2315,9 +2315,9 @@
       ]
     },
     {
-      "id": "p1797232898687_104",
+      "id": "p1797233531731_104",
       "name": "BL211030/B1 壁灯 马良 单色3000K",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1925,
@@ -2337,9 +2337,9 @@
       ]
     },
     {
-      "id": "p1797232898687_105",
+      "id": "p1797233531731_105",
       "name": "DL211030/T1 台灯 马良 单色3000K",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2065,
@@ -2359,9 +2359,9 @@
       ]
     },
     {
-      "id": "p1797232898687_106",
+      "id": "p1797233531731_106",
       "name": "GL211030/5L 长餐吊 马良 单色3000K",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 6195,
@@ -2381,9 +2381,9 @@
       ]
     },
     {
-      "id": "p1797232898687_107",
+      "id": "p1797233531731_107",
       "name": "GL211030/C10（φ150） 楼梯灯 马良",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 18850,
@@ -2403,9 +2403,9 @@
       ]
     },
     {
-      "id": "p1797232898687_108",
+      "id": "p1797233531731_108",
       "name": "GL211030/C12（φ150） 客厅灯 马良",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 14887.5,
@@ -2425,9 +2425,9 @@
       ]
     },
     {
-      "id": "p1797232898687_109",
+      "id": "p1797233531731_109",
       "name": "GL220820/C19 双色 硕果φ150球",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 11305,
@@ -2447,9 +2447,9 @@
       ]
     },
     {
-      "id": "p1797232898687_110",
+      "id": "p1797233531731_110",
       "name": "GL240720/1100L双面 长餐吊 皇冠",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 5285,
@@ -2469,9 +2469,9 @@
       ]
     },
     {
-      "id": "p1797232898687_111",
+      "id": "p1797233531731_111",
       "name": "GL240720/C3双面 横吊 皇冠",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 9555,
@@ -2491,9 +2491,9 @@
       ]
     },
     {
-      "id": "p1797232898687_112",
+      "id": "p1797233531731_112",
       "name": "GL240720/L5 皇冠",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 23265,
@@ -2513,9 +2513,9 @@
       ]
     },
     {
-      "id": "p1797232898687_113",
+      "id": "p1797233531731_113",
       "name": "GL240419/13 倾城 双色/智灯/天猫",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 14238,
@@ -2535,9 +2535,9 @@
       ]
     },
     {
-      "id": "p1797232898687_114",
+      "id": "p1797233531731_114",
       "name": "GL240419/1L 倾城 双色/智灯/天猫",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1323,
@@ -2557,9 +2557,9 @@
       ]
     },
     {
-      "id": "p1797232898687_115",
+      "id": "p1797233531731_115",
       "name": "GL200109/3+3 牵牛花",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4375,
@@ -2579,9 +2579,9 @@
       ]
     },
     {
-      "id": "p1797232898687_116",
+      "id": "p1797233531731_116",
       "name": "GL200109/6+6 牵牛花",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 8995,
@@ -2601,9 +2601,9 @@
       ]
     },
     {
-      "id": "p1797232898687_117",
+      "id": "p1797233531731_117",
       "name": "GL22102/20 金箍棒",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 15500,
@@ -2623,9 +2623,9 @@
       ]
     },
     {
-      "id": "p1797232898687_118",
+      "id": "p1797233531731_118",
       "name": "SL230716/1 太古 单吊",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2450,
@@ -2645,9 +2645,9 @@
       ]
     },
     {
-      "id": "p1797232898687_119",
+      "id": "p1797233531731_119",
       "name": "SL230101/C3 月兔 餐吊",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4865,
@@ -2667,9 +2667,9 @@
       ]
     },
     {
-      "id": "p1797232898687_120",
+      "id": "p1797233531731_120",
       "name": "SL230101/C5 月兔 餐吊",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 7595,
@@ -2689,9 +2689,9 @@
       ]
     },
     {
-      "id": "p1797232898687_121",
+      "id": "p1797233531731_121",
       "name": "SL230101/C14 月兔 客吊",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 18095,
@@ -2711,9 +2711,9 @@
       ]
     },
     {
-      "id": "p1797232898687_122",
+      "id": "p1797233531731_122",
       "name": "SL230101/B1 月兔 壁灯",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1995,
@@ -2733,9 +2733,9 @@
       ]
     },
     {
-      "id": "p1797232898687_123",
+      "id": "p1797233531731_123",
       "name": "GL240216/5D 水晶 带升降 智灯/双色/天猫",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4760,
@@ -2755,9 +2755,9 @@
       ]
     },
     {
-      "id": "p1797232898687_124",
+      "id": "p1797233531731_124",
       "name": "GL240313/1500 问界 单色/分段",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4067,
@@ -2777,9 +2777,9 @@
       ]
     },
     {
-      "id": "p1797232898687_125",
+      "id": "p1797233531731_125",
       "name": "GL240310/C 双色/智灯/天猫 荣耀",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3332,
@@ -2799,9 +2799,9 @@
       ]
     },
     {
-      "id": "p1797232898687_126",
+      "id": "p1797233531731_126",
       "name": "SL250101/φ600 目悦",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2250,
@@ -2821,9 +2821,9 @@
       ]
     },
     {
-      "id": "p1797232898687_127",
+      "id": "p1797233531731_127",
       "name": "CL230320/φ800 赤兔 双色/辅光3000K",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 5355,
@@ -2843,9 +2843,9 @@
       ]
     },
     {
-      "id": "p1797232898687_128",
+      "id": "p1797233531731_128",
       "name": "GL240428/C 飞行 普通双色变光",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3430,
@@ -2865,9 +2865,9 @@
       ]
     },
     {
-      "id": "p1797232898687_129",
+      "id": "p1797233531731_129",
       "name": "CL240328/φ700 新沐圆 普通双色变光",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3871,
@@ -2887,9 +2887,9 @@
       ]
     },
     {
-      "id": "p1797232898687_130",
+      "id": "p1797233531732_130",
       "name": "GL240613/Φ400 珍珠项链 双色/离线语音/智灯/天猫/小爱小爱",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2450,
@@ -2909,9 +2909,9 @@
       ]
     },
     {
-      "id": "p1797232898687_131",
+      "id": "p1797233531732_131",
       "name": "GL240301/φ600 双色/智灯 明月",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3332,
@@ -2931,9 +2931,9 @@
       ]
     },
     {
-      "id": "p1797232898687_132",
+      "id": "p1797233531732_132",
       "name": "GL16822/600L吊线 圆满 单色3000K",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2695,
@@ -2953,9 +2953,9 @@
       ]
     },
     {
-      "id": "p1797232898687_133",
+      "id": "p1797233531732_133",
       "name": "GL新190617/450D 餐吊 水母 单色3000K",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3780,
@@ -2975,9 +2975,9 @@
       ]
     },
     {
-      "id": "p1797232898687_134",
+      "id": "p1797233531732_134",
       "name": "GL新190617/600D 餐吊 水母 单色3000K",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4585,
@@ -2997,9 +2997,9 @@
       ]
     },
     {
-      "id": "p1797232898687_135",
+      "id": "p1797233531732_135",
       "name": "GL240722/120C1 韩国金 新昆仑 升降/单色3000K/手扫",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1603,
@@ -3019,9 +3019,9 @@
       ]
     },
     {
-      "id": "p1797232898687_136",
+      "id": "p1797233531732_136",
       "name": "GL240722/120C2 珍珠黑 新昆仑 升降/单色3000K/手扫",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1603,
@@ -3041,9 +3041,9 @@
       ]
     },
     {
-      "id": "p1797232898687_137",
+      "id": "p1797233531732_137",
       "name": "BL190920/A 点线 单色3000K",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1575,
@@ -3063,9 +3063,9 @@
       ]
     },
     {
-      "id": "p1797232898687_138",
+      "id": "p1797233531732_138",
       "name": "BL190920/B 点线 单色3000K",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1120,
@@ -3085,9 +3085,9 @@
       ]
     },
     {
-      "id": "p1797232898687_139",
+      "id": "p1797233531732_139",
       "name": "BL230525/H600枪灰 镜前灯 单色4000K",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1295,
@@ -3107,9 +3107,9 @@
       ]
     },
     {
-      "id": "p1797232898687_140",
+      "id": "p1797233531732_140",
       "name": "BL230525/H800枪灰 镜前灯 单色4000K",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1645,
@@ -3129,9 +3129,9 @@
       ]
     },
     {
-      "id": "p1797232898687_141",
+      "id": "p1797233531732_141",
       "name": "BL230525/H1000枪灰 镜前灯 单色4000K",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1995,
@@ -3151,9 +3151,9 @@
       ]
     },
     {
-      "id": "p1797232898687_142",
+      "id": "p1797233531732_142",
       "name": "BL200800/A 黑 壁灯 单色可调光",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1995,
@@ -3173,9 +3173,9 @@
       ]
     },
     {
-      "id": "p1797232898687_143",
+      "id": "p1797233531732_143",
       "name": "BL200800/B 白 壁灯 单色可调光",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1995,
@@ -3195,9 +3195,9 @@
       ]
     },
     {
-      "id": "p1797232898687_144",
+      "id": "p1797233531732_144",
       "name": "BL230327/J1200 长虹 金色 单色3000K",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2275,
@@ -3217,9 +3217,9 @@
       ]
     },
     {
-      "id": "p1797232898687_145",
+      "id": "p1797233531732_145",
       "name": "BL230327/1500H 长虹 黑色 单色3000K",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2695,
@@ -3239,9 +3239,9 @@
       ]
     },
     {
-      "id": "p1797232898687_146",
+      "id": "p1797233531732_146",
       "name": "BL200803/A 壁灯 不带光源",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3850,
@@ -3261,9 +3261,9 @@
       ]
     },
     {
-      "id": "p1797232898687_147",
+      "id": "p1797233531732_147",
       "name": "BL200808/B2 壁灯 不带光源",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3220,
@@ -3283,9 +3283,9 @@
       ]
     },
     {
-      "id": "p1797232898687_148",
+      "id": "p1797233531732_148",
       "name": "BL230412/B1 风华 单色3000K",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1645,
@@ -3305,9 +3305,9 @@
       ]
     },
     {
-      "id": "p1797232898687_149",
+      "id": "p1797233531732_149",
       "name": "BL230413/B2 鼠标 单色3000K 黑",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1295,
@@ -3327,9 +3327,9 @@
       ]
     },
     {
-      "id": "p1797232898687_150",
+      "id": "p1797233531732_150",
       "name": "BL230415/B1 横溢 单色3000K",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2275,
@@ -3349,9 +3349,9 @@
       ]
     },
     {
-      "id": "p1797232898687_151",
+      "id": "p1797233531732_151",
       "name": "BL230409/B1 栋梁 单色3000K",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1295,
@@ -3371,9 +3371,9 @@
       ]
     },
     {
-      "id": "p1797232898687_152",
+      "id": "p1797233531732_152",
       "name": "BL230410/B1 翘楚 单色3000K",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1295,
@@ -3393,9 +3393,9 @@
       ]
     },
     {
-      "id": "p1797232898687_153",
+      "id": "p1797233531732_153",
       "name": "DL240423/A1 珍珠黑 水母台灯 单色3000K 触摸感应",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2107,
@@ -3415,9 +3415,9 @@
       ]
     },
     {
-      "id": "p1797232898687_154",
+      "id": "p1797233531732_154",
       "name": "DL240423/A2 高光白 水母台灯 单色3000K 触摸感应",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2107,
@@ -3437,9 +3437,9 @@
       ]
     },
     {
-      "id": "p1797232898687_155",
+      "id": "p1797233531732_155",
       "name": "DL240423/A3 肤感棕 水母台灯 单色3000K 触摸感应",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2793,
@@ -3459,9 +3459,9 @@
       ]
     },
     {
-      "id": "p1797232898687_156",
+      "id": "p1797233531732_156",
       "name": "DL008/B1 台灯 黑色 狮子座",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2695,
@@ -3481,9 +3481,9 @@
       ]
     },
     {
-      "id": "p1797232898687_157",
+      "id": "p1797233531732_157",
       "name": "DL008/B2 台灯 小米白 狮子座",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2695,
@@ -3503,9 +3503,9 @@
       ]
     },
     {
-      "id": "p1797232898687_158",
+      "id": "p1797233531732_158",
       "name": "DL230313/D1270B 落地灯 长啸 单色3000K/手扫调光",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3045,
@@ -3525,9 +3525,9 @@
       ]
     },
     {
-      "id": "p1797232898687_159",
+      "id": "p1797233531732_159",
       "name": "DL220403/40 白球 双色/微灯控",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3220,
@@ -3547,9 +3547,9 @@
       ]
     },
     {
-      "id": "p1797232898687_160",
+      "id": "p1797233531732_160",
       "name": "DL220403/60 月球 双色/微灯控",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 5950,
@@ -3569,9 +3569,9 @@
       ]
     },
     {
-      "id": "p1797232898687_161",
+      "id": "p1797233531732_161",
       "name": "DL240600/1960 天际光 大路灯/白色 4000K/触摸调光",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 7693,
@@ -3591,9 +3591,9 @@
       ]
     },
     {
-      "id": "p1797232898687_162",
+      "id": "p1797233531732_162",
       "name": "CL250119/C 君正 全光谱",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2212.5,
@@ -3613,9 +3613,9 @@
       ]
     },
     {
-      "id": "p1797232898687_163",
+      "id": "p1797233531732_163",
       "name": "EL250109/φ400 图新",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1505,
@@ -3635,9 +3635,9 @@
       ]
     },
     {
-      "id": "p1797232898687_164",
+      "id": "p1797233531732_164",
       "name": "EL250109/φ600 图新",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2205,
@@ -3657,9 +3657,9 @@
       ]
     },
     {
-      "id": "p1797232898687_165",
+      "id": "p1797233531732_165",
       "name": "EL240903/φ600 秋恋 全光谱",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2765,
@@ -3679,9 +3679,9 @@
       ]
     },
     {
-      "id": "p1797232898687_166",
+      "id": "p1797233531732_166",
       "name": "EL250406/φ410X 安邦",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3115,
@@ -3701,9 +3701,9 @@
       ]
     },
     {
-      "id": "p1797232898687_167",
+      "id": "p1797233531732_167",
       "name": "EL250406/φ500X 安邦",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3675,
@@ -3723,9 +3723,9 @@
       ]
     },
     {
-      "id": "p1797232898687_168",
+      "id": "p1797233531732_168",
       "name": "EL250406/φ600X 安邦",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4305,
@@ -3745,9 +3745,9 @@
       ]
     },
     {
-      "id": "p1797232898687_169",
+      "id": "p1797233531732_169",
       "name": "CL250126/F 华力",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4795,
@@ -3767,9 +3767,9 @@
       ]
     },
     {
-      "id": "p1797232898687_170",
+      "id": "p1797233531732_170",
       "name": "CL250126/C 华力",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2695,
@@ -3789,9 +3789,9 @@
       ]
     },
     {
-      "id": "p1797232898687_171",
+      "id": "p1797233531732_171",
       "name": "CL250126/φ500X 华力",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2205,
@@ -3811,9 +3811,9 @@
       ]
     },
     {
-      "id": "p1797232898687_172",
+      "id": "p1797233531732_172",
       "name": "CL250126/φ600X 华力",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2625,
@@ -3833,9 +3833,9 @@
       ]
     },
     {
-      "id": "p1797232898687_173",
+      "id": "p1797233531732_173",
       "name": "GL250405/1200L 长盛 手扫调光调色",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4795,
@@ -3855,9 +3855,9 @@
       ]
     },
     {
-      "id": "p1797232898687_174",
+      "id": "p1797233531732_174",
       "name": "AJB-62036/12+54W 圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1780,
@@ -3877,9 +3877,9 @@
       ]
     },
     {
-      "id": "p1797232898687_175",
+      "id": "p1797233531732_175",
       "name": "AJB-2208/24+8W白+金",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 820,
@@ -3899,9 +3899,9 @@
       ]
     },
     {
-      "id": "p1797232898687_176",
+      "id": "p1797233531732_176",
       "name": "AJB-2208/45+12W白+金",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 980,
@@ -3921,9 +3921,9 @@
       ]
     },
     {
-      "id": "p1797232898687_177",
+      "id": "p1797233531732_177",
       "name": "AJB-2208/24+8W白+灰",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 820,
@@ -3943,9 +3943,9 @@
       ]
     },
     {
-      "id": "p1797232898687_178",
+      "id": "p1797233531732_178",
       "name": "AJB-2208/45+12W白+灰",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 980,
@@ -3965,9 +3965,9 @@
       ]
     },
     {
-      "id": "p1797232898687_179",
+      "id": "p1797233531732_179",
       "name": "AGB-5728/72W大圆 灰+香槟金 双色",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 990,
@@ -3987,9 +3987,9 @@
       ]
     },
     {
-      "id": "p1797232898687_180",
+      "id": "p1797233531732_180",
       "name": "AJB-5738/72W 大圆 金",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1079,
@@ -4009,9 +4009,9 @@
       ]
     },
     {
-      "id": "p1797232898687_181",
+      "id": "p1797233531732_181",
       "name": "AJB-5738/48W 小圆 金",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 880,
@@ -4031,9 +4031,9 @@
       ]
     },
     {
-      "id": "p1797232898687_182",
+      "id": "p1797233531732_182",
       "name": "AJB-80108/45+36W 白+浅咖",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1750,
@@ -4053,9 +4053,9 @@
       ]
     },
     {
-      "id": "p1797232898688_183",
+      "id": "p1797233531732_183",
       "name": "AJB-62123/36+70W 小方",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2460,
@@ -4075,9 +4075,9 @@
       ]
     },
     {
-      "id": "p1797232898688_184",
+      "id": "p1797233531732_184",
       "name": "AJB-62123/100W 椭圆长吊",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3984,
@@ -4097,9 +4097,9 @@
       ]
     },
     {
-      "id": "p1797232898688_185",
+      "id": "p1797233531732_185",
       "name": "AJB-62125/19+45W 圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1890,
@@ -4119,9 +4119,9 @@
       ]
     },
     {
-      "id": "p1797232898688_186",
+      "id": "p1797233531732_186",
       "name": "AJB-62126/27+40W 圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2064,
@@ -4141,9 +4141,9 @@
       ]
     },
     {
-      "id": "p1797232898688_187",
+      "id": "p1797233531732_187",
       "name": "AJB-62110/45+80W 小方",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2200,
@@ -4163,9 +4163,9 @@
       ]
     },
     {
-      "id": "p1797232898688_188",
+      "id": "p1797233531732_188",
       "name": "AJB-62110/39+62W 圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2120,
@@ -4185,9 +4185,9 @@
       ]
     },
     {
-      "id": "p1797232898688_189",
+      "id": "p1797233531732_189",
       "name": "AJB-7506/7W 白",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1400,
@@ -4207,9 +4207,9 @@
       ]
     },
     {
-      "id": "p1797232898688_190",
+      "id": "p1797233531732_190",
       "name": "AJB-5678/48W 小圆 深灰金",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 728,
@@ -4229,9 +4229,9 @@
       ]
     },
     {
-      "id": "p1797232898688_191",
+      "id": "p1797233531732_191",
       "name": "AJB-2286/42W 长吊",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2624,
@@ -4251,9 +4251,9 @@
       ]
     },
     {
-      "id": "p1797232898688_192",
+      "id": "p1797233531732_192",
       "name": "AJB-82005/60W 400圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1568,
@@ -4273,9 +4273,9 @@
       ]
     },
     {
-      "id": "p1797232898688_193",
+      "id": "p1797233531732_193",
       "name": "AJB-82005/80W 500圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2208,
@@ -4295,9 +4295,9 @@
       ]
     },
     {
-      "id": "p1797232898688_194",
+      "id": "p1797233531732_194",
       "name": "AJB-82010/48+103W 600圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2224,
@@ -4317,9 +4317,9 @@
       ]
     },
     {
-      "id": "p1797232898688_195",
+      "id": "p1797233531732_195",
       "name": "AJB-7515/6W 冰花白",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1152,
@@ -4339,9 +4339,9 @@
       ]
     },
     {
-      "id": "p1797232898688_196",
+      "id": "p1797233531732_196",
       "name": "AJB-7515/6W 冰花灰",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1152,
@@ -4361,9 +4361,9 @@
       ]
     },
     {
-      "id": "p1797232898688_197",
+      "id": "p1797233531732_197",
       "name": "AJB-7515/6W 冰花金",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1152,
@@ -4383,9 +4383,9 @@
       ]
     },
     {
-      "id": "p1797232898688_198",
+      "id": "p1797233531732_198",
       "name": "AJB-62216/65W 500圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2064,
@@ -4405,9 +4405,9 @@
       ]
     },
     {
-      "id": "p1797232898688_199",
+      "id": "p1797233531732_199",
       "name": "AJB-62216/81W 600圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2704,
@@ -4427,9 +4427,9 @@
       ]
     },
     {
-      "id": "p1797232898688_200",
+      "id": "p1797233531732_200",
       "name": "AJB-5755/72W",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 920,
@@ -4449,9 +4449,9 @@
       ]
     },
     {
-      "id": "p1797232898688_201",
+      "id": "p1797233531732_201",
       "name": "AJB-62273/120+133W 大长方",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3510,
@@ -4471,9 +4471,9 @@
       ]
     },
     {
-      "id": "p1797232898688_202",
+      "id": "p1797233531732_202",
       "name": "AJB-62273/54+71W 600圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1808,
@@ -4493,9 +4493,9 @@
       ]
     },
     {
-      "id": "p1797232898688_203",
+      "id": "p1797233531732_203",
       "name": "AJB-62273/30+59W 500圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1488,
@@ -4515,9 +4515,9 @@
       ]
     },
     {
-      "id": "p1797232898688_204",
+      "id": "p1797233531732_204",
       "name": "AJB-62273/18+45W 400圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1248,
@@ -4537,9 +4537,9 @@
       ]
     },
     {
-      "id": "p1797232898688_205",
+      "id": "p1797233531732_205",
       "name": "AJB-62265/45+38W 600圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1904,
@@ -4559,9 +4559,9 @@
       ]
     },
     {
-      "id": "p1797232898688_206",
+      "id": "p1797233531732_206",
       "name": "AJB-62265/36+31W 500圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1584,
@@ -4581,9 +4581,9 @@
       ]
     },
     {
-      "id": "p1797232898688_207",
+      "id": "p1797233531732_207",
       "name": "AJB-62265/30+26W 400圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1344,
@@ -4603,9 +4603,9 @@
       ]
     },
     {
-      "id": "p1797232898688_208",
+      "id": "p1797233531732_208",
       "name": "AJB-5798/72W 大圆金",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 936,
@@ -4625,9 +4625,9 @@
       ]
     },
     {
-      "id": "p1797232898688_209",
+      "id": "p1797233531732_209",
       "name": "AJB-5798/72W 大圆灰",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 936,
@@ -4647,9 +4647,9 @@
       ]
     },
     {
-      "id": "p1797232898688_210",
+      "id": "p1797233531732_210",
       "name": "AJB-62326/144+129W 大长方",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3745,
@@ -4669,9 +4669,9 @@
       ]
     },
     {
-      "id": "p1797232898688_211",
+      "id": "p1797233531732_211",
       "name": "AJB-62326/36+54W 500圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1745,
@@ -4691,9 +4691,9 @@
       ]
     },
     {
-      "id": "p1797232898688_212",
+      "id": "p1797233531732_212",
       "name": "AJB-62326/48+67W 600圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2145,
@@ -4713,9 +4713,9 @@
       ]
     },
     {
-      "id": "p1797232898688_213",
+      "id": "p1797233531732_213",
       "name": "AJB-62328/180+181W 大长方",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3505,
@@ -4735,9 +4735,9 @@
       ]
     },
     {
-      "id": "p1797232898688_214",
+      "id": "p1797233531732_214",
       "name": "AJB-62328/27+71W 500圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1665,
@@ -4757,9 +4757,9 @@
       ]
     },
     {
-      "id": "p1797232898688_215",
+      "id": "p1797233531732_215",
       "name": "AJB-62328/54+89W 600圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2145,
@@ -4779,9 +4779,9 @@
       ]
     },
     {
-      "id": "p1797232898688_216",
+      "id": "p1797233531732_216",
       "name": "AJB-62328/96+128W 800圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3105,
@@ -4801,9 +4801,9 @@
       ]
     },
     {
-      "id": "p1797232898688_217",
+      "id": "p1797233531732_217",
       "name": "HG-253529/600圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2200,
@@ -4824,9 +4824,9 @@
       ]
     },
     {
-      "id": "p1797232898688_218",
+      "id": "p1797233531732_218",
       "name": "HG-韶晖/大长方",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4350,
@@ -4847,9 +4847,9 @@
       ]
     },
     {
-      "id": "p1797232898688_219",
+      "id": "p1797233531732_219",
       "name": "HG-韶晖/500圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2390,
@@ -4869,9 +4869,9 @@
       ]
     },
     {
-      "id": "p1797232898688_220",
+      "id": "p1797233531732_220",
       "name": "HG-韶晖/600圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2800,
@@ -4891,9 +4891,9 @@
       ]
     },
     {
-      "id": "p1797232898688_221",
+      "id": "p1797233531732_221",
       "name": "HG-韶晖/1100长吊",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3555,
@@ -4913,9 +4913,9 @@
       ]
     },
     {
-      "id": "p1797232898688_222",
+      "id": "p1797233531732_222",
       "name": "HG-繁星点点/大长方",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4350,
@@ -4935,9 +4935,9 @@
       ]
     },
     {
-      "id": "p1797232898688_223",
+      "id": "p1797233531732_223",
       "name": "HG-繁星点点/小圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2120,
@@ -4957,9 +4957,9 @@
       ]
     },
     {
-      "id": "p1797232898688_224",
+      "id": "p1797233531732_224",
       "name": "HG-繁星点点/中圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2680,
@@ -4979,9 +4979,9 @@
       ]
     },
     {
-      "id": "p1797232898688_225",
+      "id": "p1797233531732_225",
       "name": "HG-千韵/6D",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3735,
@@ -5002,9 +5002,9 @@
       ]
     },
     {
-      "id": "p1797232898688_226",
+      "id": "p1797233531732_226",
       "name": "HG-千韵/10D",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 6285,
@@ -5025,9 +5025,9 @@
       ]
     },
     {
-      "id": "p1797232898688_227",
+      "id": "p1797233531732_227",
       "name": "HG-裴丽/180 壁灯",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 970,
@@ -5047,9 +5047,9 @@
       ]
     },
     {
-      "id": "p1797232898688_228",
+      "id": "p1797233531732_228",
       "name": "HG-辰光/台灯",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1490,
@@ -5069,9 +5069,9 @@
       ]
     },
     {
-      "id": "p1797232898688_229",
+      "id": "p1797233531732_229",
       "name": "HG-辰光/落地灯24W",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2580,
@@ -5091,9 +5091,9 @@
       ]
     },
     {
-      "id": "p1797232898688_230",
+      "id": "p1797233531732_230",
       "name": "HG-辰光/吊灯12W",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1670,
@@ -5113,9 +5113,9 @@
       ]
     },
     {
-      "id": "p1797232898688_231",
+      "id": "p1797233531732_231",
       "name": "HG-辰光/吊灯24W",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2150,
@@ -5135,9 +5135,9 @@
       ]
     },
     {
-      "id": "p1797232898688_232",
+      "id": "p1797233531732_232",
       "name": "HG-清雅/落地灯",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3366,
@@ -5157,9 +5157,9 @@
       ]
     },
     {
-      "id": "p1797232898688_233",
+      "id": "p1797233531732_233",
       "name": "HG-231382/大长方",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3960,
@@ -5180,9 +5180,9 @@
       ]
     },
     {
-      "id": "p1797232898688_234",
+      "id": "p1797233531732_234",
       "name": "HG-231382/小方",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1960,
@@ -5203,9 +5203,9 @@
       ]
     },
     {
-      "id": "p1797232898688_235",
+      "id": "p1797233531732_235",
       "name": "HG-231382/小圆",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2120,
@@ -5226,9 +5226,9 @@
       ]
     },
     {
-      "id": "p1797232898688_236",
+      "id": "p1797233531732_236",
       "name": "LanB-66069/500",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1200,
@@ -5248,9 +5248,9 @@
       ]
     },
     {
-      "id": "p1797232898688_237",
+      "id": "p1797233531732_237",
       "name": "LanB-66069/600",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1360,
@@ -5270,9 +5270,9 @@
       ]
     },
     {
-      "id": "p1797232898688_238",
+      "id": "p1797233531732_238",
       "name": "宝石D/圆13",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 10626,
@@ -5292,9 +5292,9 @@
       ]
     },
     {
-      "id": "p1797232898688_239",
+      "id": "p1797233531732_239",
       "name": "宝石D/长6",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4850,
@@ -5314,9 +5314,9 @@
       ]
     },
     {
-      "id": "p1797232898688_240",
+      "id": "p1797233531732_240",
       "name": "宝石L/3叉 落地灯",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 5236,
@@ -5336,9 +5336,9 @@
       ]
     },
     {
-      "id": "p1797232898688_241",
+      "id": "p1797233531732_241",
       "name": "曙光D/中",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3360,
@@ -5358,9 +5358,9 @@
       ]
     },
     {
-      "id": "p1797232898688_242",
+      "id": "p1797233531732_242",
       "name": "穿越D/大",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 7560,
@@ -5380,9 +5380,9 @@
       ]
     },
     {
-      "id": "p1797232898688_243",
+      "id": "p1797233531732_243",
       "name": "穿越D/中",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 6440,
@@ -5402,9 +5402,9 @@
       ]
     },
     {
-      "id": "p1797232898688_244",
+      "id": "p1797233531732_244",
       "name": "凤舞D/长5",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4435,
@@ -5424,9 +5424,9 @@
       ]
     },
     {
-      "id": "p1797232898688_245",
+      "id": "p1797233531732_245",
       "name": "弯月D/2 单吊",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1880,
@@ -5446,9 +5446,9 @@
       ]
     },
     {
-      "id": "p1797232898688_246",
+      "id": "p1797233531732_246",
       "name": "弯月L/3 落地灯",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4347,
@@ -5468,9 +5468,9 @@
       ]
     },
     {
-      "id": "p1797232898688_247",
+      "id": "p1797233531732_247",
       "name": "星链D/14 两层（黄光智能调光）",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 15365,
@@ -5490,9 +5490,9 @@
       ]
     },
     {
-      "id": "p1797232898688_248",
+      "id": "p1797233531732_248",
       "name": "星链D/24组合（黄光智能调光）",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 26516,
@@ -5512,9 +5512,9 @@
       ]
     },
     {
-      "id": "p1797232898688_249",
+      "id": "p1797233531732_249",
       "name": "高山D/900(黄光智能调光)",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 21840,
@@ -5534,9 +5534,9 @@
       ]
     },
     {
-      "id": "p1797232898688_250",
+      "id": "p1797233531732_250",
       "name": "云影D/长7",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 9660,
@@ -5556,9 +5556,9 @@
       ]
     },
     {
-      "id": "p1797232898688_251",
+      "id": "p1797233531732_251",
       "name": "甜甜圈D/8+1NEW（黄光智能调光）",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 7665,
@@ -5578,9 +5578,9 @@
       ]
     },
     {
-      "id": "p1797232898688_252",
+      "id": "p1797233531732_252",
       "name": "甜甜圈D/5+1NEW（黄光智能调光）",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 5082,
@@ -5600,9 +5600,9 @@
       ]
     },
     {
-      "id": "p1797232898688_253",
+      "id": "p1797233531732_253",
       "name": "甜甜圈D/长3NEW（黄光智能调光）",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3100,
@@ -5622,9 +5622,9 @@
       ]
     },
     {
-      "id": "p1797232898688_254",
+      "id": "p1797233531732_254",
       "name": "甜甜圈L/大号3NEW（黄光）",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4466,
@@ -5644,9 +5644,9 @@
       ]
     },
     {
-      "id": "p1797232898688_255",
+      "id": "p1797233531732_255",
       "name": "甜甜圈T/小1NEW(黄光无极触摸)",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2387,
@@ -5666,9 +5666,9 @@
       ]
     },
     {
-      "id": "p1797232898688_256",
+      "id": "p1797233531732_256",
       "name": "双子光L/大（黄光智能调光）",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 6265,
@@ -5688,9 +5688,9 @@
       ]
     },
     {
-      "id": "p1797232898688_257",
+      "id": "p1797233531732_257",
       "name": "琉云D/8",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 5565,
@@ -5710,9 +5710,9 @@
       ]
     },
     {
-      "id": "p1797232898688_258",
+      "id": "p1797233531732_258",
       "name": "琉云D/长3",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3135,
@@ -5732,9 +5732,9 @@
       ]
     },
     {
-      "id": "p1797232898688_259",
+      "id": "p1797233531732_259",
       "name": "朦胧D/8+4",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 7350,
@@ -5754,9 +5754,9 @@
       ]
     },
     {
-      "id": "p1797232898688_260",
+      "id": "p1797233531732_260",
       "name": "朦胧D/8",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 5740,
@@ -5776,9 +5776,9 @@
       ]
     },
     {
-      "id": "p1797232898688_261",
+      "id": "p1797233531732_261",
       "name": "朦胧D/长3",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3420,
@@ -5798,9 +5798,9 @@
       ]
     },
     {
-      "id": "p1797232898688_262",
+      "id": "p1797233531732_262",
       "name": "硕果X/5 升级版NEW",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3150,
@@ -5820,9 +5820,9 @@
       ]
     },
     {
-      "id": "p1797232898688_263",
+      "id": "p1797233531732_263",
       "name": "硕果X/8 升级版NEW",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4886,
@@ -5842,9 +5842,9 @@
       ]
     },
     {
-      "id": "p1797232898688_264",
+      "id": "p1797233531732_264",
       "name": "硕果D/长3 升级版NEW",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2950,
@@ -5864,9 +5864,9 @@
       ]
     },
     {
-      "id": "p1797232898688_265",
+      "id": "p1797233531732_265",
       "name": "YX-YD606/12+8+4+1",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 19800,
@@ -5886,9 +5886,9 @@
       ]
     },
     {
-      "id": "p1797232898688_266",
+      "id": "p1797233531732_266",
       "name": "YX-YD606/6架子",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4480,
@@ -5908,9 +5908,9 @@
       ]
     },
     {
-      "id": "p1797232898688_267",
+      "id": "p1797233531732_267",
       "name": "YX-YD606/10+5架子",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 10080,
@@ -5930,9 +5930,9 @@
       ]
     },
     {
-      "id": "p1797232898688_268",
+      "id": "p1797233531732_268",
       "name": "YX-YD625/1",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1375,
@@ -5952,9 +5952,9 @@
       ]
     },
     {
-      "id": "p1797232898688_269",
+      "id": "p1797233531732_269",
       "name": "YX-YX631/45A",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2280,
@@ -5974,9 +5974,9 @@
       ]
     },
     {
-      "id": "p1797232898688_270",
+      "id": "p1797233531732_270",
       "name": "YX-YX631/52A",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2840,
@@ -5996,9 +5996,9 @@
       ]
     },
     {
-      "id": "p1797232898688_271",
+      "id": "p1797233531732_271",
       "name": "YX-YD636-5",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4240,
@@ -6018,9 +6018,9 @@
       ]
     },
     {
-      "id": "p1797232898688_272",
+      "id": "p1797233531732_272",
       "name": "YX-YD636-6+1",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 6000,
@@ -6040,9 +6040,9 @@
       ]
     },
     {
-      "id": "p1797232898688_273",
+      "id": "p1797233531732_273",
       "name": "YX-YD636-1",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1430,
@@ -6062,9 +6062,9 @@
       ]
     },
     {
-      "id": "p1797232898688_274",
+      "id": "p1797233531732_274",
       "name": "YX-YD635-5+1",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4760,
@@ -6084,9 +6084,9 @@
       ]
     },
     {
-      "id": "p1797232898688_275",
+      "id": "p1797233531732_275",
       "name": "YX-YD635-10+5+1",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 14800,
@@ -6106,9 +6106,9 @@
       ]
     },
     {
-      "id": "p1797232898688_276",
+      "id": "p1797233531732_276",
       "name": "YX-YD635-1",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1375,
@@ -6128,9 +6128,9 @@
       ]
     },
     {
-      "id": "p1797232898688_277",
+      "id": "p1797233531732_277",
       "name": "YX-YD627/12",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 7120,
@@ -6150,9 +6150,9 @@
       ]
     },
     {
-      "id": "p1797232898688_278",
+      "id": "p1797233531732_278",
       "name": "YX-YD627/8",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4640,
@@ -6172,9 +6172,9 @@
       ]
     },
     {
-      "id": "p1797232898688_279",
+      "id": "p1797233531732_279",
       "name": "YX-YD627/6",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3480,
@@ -6194,9 +6194,9 @@
       ]
     },
     {
-      "id": "p1797232898688_280",
+      "id": "p1797233531732_280",
       "name": "YX-YX915/40A",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2680,
@@ -6216,9 +6216,9 @@
       ]
     },
     {
-      "id": "p1797232898688_281",
+      "id": "p1797233531732_281",
       "name": "YX-YD633/1203",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4160,
@@ -6238,9 +6238,9 @@
       ]
     },
     {
-      "id": "p1797232898688_282",
+      "id": "p1797233531732_282",
       "name": "YX-YD633/943",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3600,
@@ -6260,9 +6260,9 @@
       ]
     },
     {
-      "id": "p1797232898688_283",
+      "id": "p1797233531732_283",
       "name": "YX-YD659/5",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 5440,
@@ -6282,9 +6282,9 @@
       ]
     },
     {
-      "id": "p1797232898688_284",
+      "id": "p1797233531732_284",
       "name": "YX-YD659/1",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1750,
@@ -6304,9 +6304,9 @@
       ]
     },
     {
-      "id": "p1797232898688_285",
+      "id": "p1797233531732_285",
       "name": "YX-YB659/1Y",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1720,
@@ -6326,9 +6326,9 @@
       ]
     },
     {
-      "id": "p1797232898688_286",
+      "id": "p1797233531732_286",
       "name": "YX-YD660/6+1",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 6240,
@@ -6348,9 +6348,9 @@
       ]
     },
     {
-      "id": "p1797232898688_287",
+      "id": "p1797233531732_287",
       "name": "YX-YD660/8+1",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 7440,
@@ -6370,9 +6370,9 @@
       ]
     },
     {
-      "id": "p1797232898688_288",
+      "id": "p1797233531732_288",
       "name": "YX-YD660/10+5+1",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 15800,
@@ -6392,9 +6392,9 @@
       ]
     },
     {
-      "id": "p1797232898688_289",
+      "id": "p1797233531732_289",
       "name": "YX-YD660/25",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 22800,
@@ -6414,9 +6414,9 @@
       ]
     },
     {
-      "id": "p1797232898688_290",
+      "id": "p1797233531732_290",
       "name": "YX-YD660/1",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1550,
@@ -6436,9 +6436,9 @@
       ]
     },
     {
-      "id": "p1797232898688_291",
+      "id": "p1797233531732_291",
       "name": "YX-YX668/8+4",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 10240,
@@ -6458,9 +6458,9 @@
       ]
     },
     {
-      "id": "p1797232898688_292",
+      "id": "p1797233531732_292",
       "name": "YX-YD668/6",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4760,
@@ -6480,9 +6480,9 @@
       ]
     },
     {
-      "id": "p1797232898688_293",
+      "id": "p1797233531732_293",
       "name": "YX-YD668/6Y",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4640,
@@ -6502,9 +6502,9 @@
       ]
     },
     {
-      "id": "p1797232898688_294",
+      "id": "p1797233531732_294",
       "name": "YX-YD668/5",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3880,
@@ -6524,9 +6524,9 @@
       ]
     },
     {
-      "id": "p1797232898688_295",
+      "id": "p1797233531732_295",
       "name": "YX-YD680/1",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1350,
@@ -6546,9 +6546,9 @@
       ]
     },
     {
-      "id": "p1797232898688_296",
+      "id": "p1797233531732_296",
       "name": "YX-YD680/5",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4400,
@@ -6568,9 +6568,9 @@
       ]
     },
     {
-      "id": "p1797232898688_297",
+      "id": "p1797233531732_297",
       "name": "YX-YD666/1",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1620,
@@ -6590,9 +6590,9 @@
       ]
     },
     {
-      "id": "p1797232898688_298",
+      "id": "p1797233531732_298",
       "name": "YX-YD666/5",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4640,
@@ -6612,9 +6612,9 @@
       ]
     },
     {
-      "id": "p1797232898688_299",
+      "id": "p1797233531732_299",
       "name": "YX-YD667/10+5+5",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 12420,
@@ -6634,9 +6634,9 @@
       ]
     },
     {
-      "id": "p1797232898688_300",
+      "id": "p1797233531732_300",
       "name": "YX-YD667/10+5",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 9270,
@@ -6656,9 +6656,9 @@
       ]
     },
     {
-      "id": "p1797232898688_301",
+      "id": "p1797233531732_301",
       "name": "YX-YD667/8+4",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 6880,
@@ -6678,9 +6678,9 @@
       ]
     },
     {
-      "id": "p1797232898688_302",
+      "id": "p1797233531732_302",
       "name": "YX-YX667/8",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 5320,
@@ -6700,9 +6700,9 @@
       ]
     },
     {
-      "id": "p1797232898688_303",
+      "id": "p1797233531732_303",
       "name": "YX-YX8001/6",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3360,
@@ -6722,9 +6722,9 @@
       ]
     },
     {
-      "id": "p1797232898688_304",
+      "id": "p1797233531732_304",
       "name": "YX-YX8001/8+4",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 5460,
@@ -6744,9 +6744,9 @@
       ]
     },
     {
-      "id": "p1797232898688_305",
+      "id": "p1797233531732_305",
       "name": "YX-YX8001/10+5",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 6860,
@@ -6766,9 +6766,9 @@
       ]
     },
     {
-      "id": "p1797232898688_306",
+      "id": "p1797233531732_306",
       "name": "YX-YD8001/8餐吊",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4165,
@@ -6788,9 +6788,9 @@
       ]
     },
     {
-      "id": "p1797232898688_307",
+      "id": "p1797233531732_307",
       "name": "BJL-9860/(800+600+400)*2大灯",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 19350,
@@ -6810,9 +6810,9 @@
       ]
     },
     {
-      "id": "p1797232898688_308",
+      "id": "p1797233531732_308",
       "name": "BJL-9860/B360 壁灯",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1540,
@@ -6832,9 +6832,9 @@
       ]
     },
     {
-      "id": "p1797232898688_309",
+      "id": "p1797233531732_309",
       "name": "BJL-9860/B460 壁灯",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1820,
@@ -6854,9 +6854,9 @@
       ]
     },
     {
-      "id": "p1797232898688_310",
+      "id": "p1797233531732_310",
       "name": "BJL-9885/Q800+600+400",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 12530,
@@ -6876,9 +6876,9 @@
       ]
     },
     {
-      "id": "p1797232898688_311",
+      "id": "p1797233531732_311",
       "name": "BJL-9885/Q800+500",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 8960,
@@ -6898,9 +6898,9 @@
       ]
     },
     {
-      "id": "p1797232898688_312",
+      "id": "p1797233531732_312",
       "name": "BJL-9885/CD1200*40长条",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4180,
@@ -6920,9 +6920,9 @@
       ]
     },
     {
-      "id": "p1797232898688_313",
+      "id": "p1797233531732_313",
       "name": "BJL-9885/X500 吸顶",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4550,
@@ -6942,9 +6942,9 @@
       ]
     },
     {
-      "id": "p1797232898688_314",
+      "id": "p1797233531732_314",
       "name": "BJL-9885/X600 吸顶",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 5530,
@@ -6964,9 +6964,9 @@
       ]
     },
     {
-      "id": "p1797232898688_315",
+      "id": "p1797233531732_315",
       "name": "BJL-9888/Q800+600+500 平行",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 13860,
@@ -6986,9 +6986,9 @@
       ]
     },
     {
-      "id": "p1797232898688_316",
+      "id": "p1797233531732_316",
       "name": "BJL-9878/X500 吸顶",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2730,
@@ -7008,9 +7008,9 @@
       ]
     },
     {
-      "id": "p1797232898688_317",
+      "id": "p1797233531732_317",
       "name": "BJL-9878/X600 吸顶",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3430,
@@ -7030,9 +7030,9 @@
       ]
     },
     {
-      "id": "p1797232898688_318",
+      "id": "p1797233531732_318",
       "name": "BJL-9875/Q800+600+400 平行",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4792,
@@ -7052,9 +7052,9 @@
       ]
     },
     {
-      "id": "p1797232898688_319",
+      "id": "p1797233531732_319",
       "name": "BJL-61006/φ400",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1440,
@@ -7074,9 +7074,9 @@
       ]
     },
     {
-      "id": "p1797232898688_320",
+      "id": "p1797233531732_320",
       "name": "BJL-61006/φ500",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1840,
@@ -7096,9 +7096,9 @@
       ]
     },
     {
-      "id": "p1797232898688_321",
+      "id": "p1797233531732_321",
       "name": "BJL-9898/CD1500",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4350,
@@ -7119,9 +7119,9 @@
       ]
     },
     {
-      "id": "p1797232898688_322",
+      "id": "p1797233531732_322",
       "name": "BJL-9899-Q500",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3640,
@@ -7142,9 +7142,9 @@
       ]
     },
     {
-      "id": "p1797232898688_323",
+      "id": "p1797233531732_323",
       "name": "BJL-8811/CD1200 直条",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4550,
@@ -7164,9 +7164,9 @@
       ]
     },
     {
-      "id": "p1797232898688_324",
+      "id": "p1797233531732_324",
       "name": "BJL-8815/Q800+500 套圈",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 9660,
@@ -7186,9 +7186,9 @@
       ]
     },
     {
-      "id": "p1797232898688_325",
+      "id": "p1797233531732_325",
       "name": "BJL-8815/Q600",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 5320,
@@ -7208,9 +7208,9 @@
       ]
     },
     {
-      "id": "p1797232898688_326",
+      "id": "p1797233531732_326",
       "name": "BJL-8815/CD1200*260 直条",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 9030,
@@ -7230,9 +7230,9 @@
       ]
     },
     {
-      "id": "p1797232898688_327",
+      "id": "p1797233531732_327",
       "name": "BJL-8815/X500",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4760,
@@ -7252,9 +7252,9 @@
       ]
     },
     {
-      "id": "p1797232898688_328",
+      "id": "p1797233531732_328",
       "name": "BJL-8815/X600",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 5530,
@@ -7274,9 +7274,9 @@
       ]
     },
     {
-      "id": "p1797232898688_329",
+      "id": "p1797233531732_329",
       "name": "BJL-8815/X800",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 8260,
@@ -7296,9 +7296,9 @@
       ]
     },
     {
-      "id": "p1797232898688_330",
+      "id": "p1797233531732_330",
       "name": "BJL-8828/Q800+600+500 平行",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 10430,
@@ -7318,9 +7318,9 @@
       ]
     },
     {
-      "id": "p1797232898688_331",
+      "id": "p1797233531732_331",
       "name": "BJL-8828/Q800+500 套圈",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 8260,
@@ -7340,9 +7340,9 @@
       ]
     },
     {
-      "id": "p1797232898688_332",
+      "id": "p1797233531732_332",
       "name": "BJL-8828/Q500",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3640,
@@ -7362,9 +7362,9 @@
       ]
     },
     {
-      "id": "p1797232898688_333",
+      "id": "p1797233531732_333",
       "name": "BJL-8828/Q600",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4830,
@@ -7384,9 +7384,9 @@
       ]
     },
     {
-      "id": "p1797232898688_334",
+      "id": "p1797233531732_334",
       "name": "BJL-8828/CD1000 长条",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3220,
@@ -7406,9 +7406,9 @@
       ]
     },
     {
-      "id": "p1797232898688_335",
+      "id": "p1797233531732_335",
       "name": "BJL-8828/CD1200 长条",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4060,
@@ -7428,9 +7428,9 @@
       ]
     },
     {
-      "id": "p1797232898688_336",
+      "id": "p1797233531732_336",
       "name": "BJL-8828/X500",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4130,
@@ -7450,9 +7450,9 @@
       ]
     },
     {
-      "id": "p1797232898688_337",
+      "id": "p1797233531732_337",
       "name": "BJL-8828/X600",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 5250,
@@ -7472,9 +7472,9 @@
       ]
     },
     {
-      "id": "p1797232898688_338",
+      "id": "p1797233531732_338",
       "name": "BJL-8828/B500 壁灯",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1610,
@@ -7494,9 +7494,9 @@
       ]
     },
     {
-      "id": "p1797232898688_339",
+      "id": "p1797233531732_339",
       "name": "BJL-8828/B600 壁灯",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2030,
@@ -7516,9 +7516,9 @@
       ]
     },
     {
-      "id": "p1797232898688_340",
+      "id": "p1797233531732_340",
       "name": "BJL-8837/Q800+500 套圈",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 11760,
@@ -7538,9 +7538,9 @@
       ]
     },
     {
-      "id": "p1797232898688_341",
+      "id": "p1797233531732_341",
       "name": "BJL-8837/Q500",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 4830,
@@ -7560,9 +7560,9 @@
       ]
     },
     {
-      "id": "p1797232898688_342",
+      "id": "p1797233531732_342",
       "name": "BJL-8837/CD1200*300 帆船",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 6860,
@@ -7582,9 +7582,9 @@
       ]
     },
     {
-      "id": "p1797232898688_343",
+      "id": "p1797233531732_343",
       "name": "BJL-8858/Q800+500 套圈",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 7630,
@@ -7604,9 +7604,9 @@
       ]
     },
     {
-      "id": "p1797232898688_344",
+      "id": "p1797233531732_344",
       "name": "BJL-8858/CD1000*40 直条",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2940,
@@ -7626,9 +7626,9 @@
       ]
     },
     {
-      "id": "p1797232898688_345",
+      "id": "p1797233531732_345",
       "name": "BJL-8858/CD1250*40 直条",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3640,
@@ -7648,9 +7648,9 @@
       ]
     },
     {
-      "id": "p1797232898688_346",
+      "id": "p1797233531732_346",
       "name": "BJL-8858/CD1500*40 直条",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 5540,
@@ -7670,9 +7670,9 @@
       ]
     },
     {
-      "id": "p1797232898688_347",
+      "id": "p1797233531732_347",
       "name": "BJL-8858/X500",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2660,
@@ -7692,9 +7692,9 @@
       ]
     },
     {
-      "id": "p1797232898688_348",
+      "id": "p1797233531732_348",
       "name": "BJL-8858/X620",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3430,
@@ -7714,9 +7714,9 @@
       ]
     },
     {
-      "id": "p1797232898688_349",
+      "id": "p1797233531732_349",
       "name": "BJL-8858/X1200*710",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 7420,
@@ -7736,9 +7736,9 @@
       ]
     },
     {
-      "id": "p1797232898688_350",
+      "id": "p1797233531732_350",
       "name": "BJL-8852D/10A+10S",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 50240,
@@ -7758,9 +7758,9 @@
       ]
     },
     {
-      "id": "p1797232898688_351",
+      "id": "p1797233531732_351",
       "name": "MD20875 宇航员",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1635,
@@ -7781,9 +7781,9 @@
       ]
     },
     {
-      "id": "p1797232898688_352",
+      "id": "p1797233531732_352",
       "name": "MD21023 宇航星球",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1635,
@@ -7803,9 +7803,9 @@
       ]
     },
     {
-      "id": "p1797232898688_353",
+      "id": "p1797233531732_353",
       "name": "MD20960 云朵女孩",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 1635,
@@ -7825,9 +7825,9 @@
       ]
     },
     {
-      "id": "p1797232898688_354",
+      "id": "p1797233531732_354",
       "name": "QQY-6283/500满天星",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3220,
@@ -7847,9 +7847,9 @@
       ]
     },
     {
-      "id": "p1797232898688_355",
+      "id": "p1797233531732_355",
       "name": "QQY-6283/600满天星",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 3920,
@@ -7869,9 +7869,9 @@
       ]
     },
     {
-      "id": "p1797232898688_356",
+      "id": "p1797233531732_356",
       "name": "QQY-6283/800满天星",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 6020,
@@ -7891,9 +7891,9 @@
       ]
     },
     {
-      "id": "p1797232898688_357",
+      "id": "p1797233531732_357",
       "name": "QQY-6816/500风扇灯",
-      "cat": "other",
+      "cat": "modern",
       "isNew": false,
       "isSale": false,
       "price": 2940,
@@ -7914,5 +7914,5 @@
     }
   ],
   "cases": [],
-  "updatedAt": 1797233756908
+  "updatedAt": 1797234469036
 }
