@@ -1642,25 +1642,37 @@ async function ghPull(manual){
   const ok = got.filter(d=>d && Array.isArray(d.products));
   if(!ok.length){ CLOUD_LAST_ERR = new Date().toLocaleString('zh-CN') + ' 三个数据源都没取到 ' + c.path; throw new Error('云端读取失败：检查仓库名、分支和文件名是否正确，或稍后重试'); }
   CLOUD_LAST_ERR = '';
+  CLOUD_STALE = false;
   const d = ok.sort((a,b)=>(b.updatedAt||0) - (a.updatedAt||0))[0];
-  // 只有「店主本机有还没推上去的更新」才保留本机，其他情况一律以云端为准
-  if(!manual && d.updatedAt && (DATA.updatedAt||0) > d.updatedAt && c.token) return 'local-newer';
+  // 本机改过且比云端新 → 保留本机，不拿云端旧数据盖掉（没填 Token 也一样保留，避免导入成果丢失）
+  if(!manual && (DATA.updatedAt||0) > (d.updatedAt||0)) return 'local-newer';
   DATA = normalizeData(d);
   saveData(false);
   syncFooter();
   render(false);
   return 'ok';
 }
-async function ghPush(){
+async function ghPush(interactive){
   const c = ghCfg();
   if(!c.repo) throw new Error('请先填写仓库名');
   if(!c.token) throw new Error('请先填写 GitHub Token');
   const api = `https://api.github.com/repos/${c.repo}/contents/${c.path}`;
   const headers = { 'Authorization':'Bearer ' + c.token, 'Accept':'application/vnd.github+json' };
-  let sha = '';
+  let sha = '', cloudCount = -1;
   const g = await fetch(api + '?ref=' + encodeURIComponent(c.branch), {headers});
-  if(g.ok){ const j = await g.json(); sha = j.sha || ''; }
+  if(g.ok){
+    const j = await g.json(); sha = j.sha || '';
+    try{ const cd = b64ToObj(j.content); cloudCount = (cd.products || []).length; }catch(e){}
+  }
   else if(g.status !== 404){ throw new Error('读取仓库失败 ' + g.status + '，检查仓库名和 Token 权限'); }
+  // 防丢数据：本机产品数比云端少一大截，多半是没拉全就保存，先拦一道
+  const localCount = (DATA.products || []).length;
+  if(!ALLOW_SHRINK && cloudCount >= 20 && localCount < Math.floor(cloudCount * 0.6)){
+    if(!interactive) throw new Error('本机只有 ' + localCount + ' 款、云端有 ' + cloudCount + ' 款，已跳过自动推送');
+    const go = confirm(`云端现有 ${cloudCount} 款产品，本机只有 ${localCount} 款，看起来是没拉全。\n直接覆盖会丢掉云端的 ${cloudCount - localCount} 款，确定要推吗？`);
+    if(!go) throw new Error('已取消，云端数据没动（' + cloudCount + ' 款）');
+    ALLOW_SHRINK = true;
+  }
   DATA.updatedAt = Date.now();
   saveData(false);
   const body = { message:'更新灯具数据 ' + new Date().toLocaleString('zh-CN'), content:b64(JSON.stringify(DATA, null, 2)), branch:c.branch };
@@ -1685,15 +1697,18 @@ function cloudStatusHTML(){
 
 /* ---- 保存后自动推送：保存 = 本机 + 云端 ---- */
 let PUSHING = false;
+let ALLOW_SHRINK = false;
+let CLOUD_STALE = false;
 async function pushAfterSave(){
   const c = ghCfg();
   if(!c.repo){ toast('已保存到本机（未连接云端）'); return; }
-  if(!c.token){ toast('已保存到本机 · 未填 Token，暂时推不到云端'); return; }
+  if(!c.token){ toast('已保存到本机 · 没填 Token，云端没更新'); return; }
+  if(CLOUD_STALE){ toast('这次没读到云端数据，为防覆盖已暂停推送；刷新页面后再保存'); return; }
   if(PUSHING){ toast('已保存 · 正在同步云端，请稍等'); return; }
   PUSHING = true;
   toast('已保存，正在同步到云端…');
   try{
-    await ghPush();
+    await ghPush(true);
     toast('已保存并同步云端 ✓ 其他设备刷新即可看到');
   }catch(err){
     toast('已保存到本机，但云端推送失败：' + (err.message || '网络异常'));
@@ -1730,12 +1745,14 @@ async function bootSync(showToast, tries){
     const r = await ghPull(false);
     if(r === 'local-newer'){
       const c = ghCfg();
-      if(c.token){ await ghPush(); syncTip('本机较新，已推到云端', 2200); }
+      if(c.token){ await ghPush(false); syncTip('本机较新，已推到云端', 2200); }
+      else syncTip('本机数据比云端新，但没填 Token，推不上去', 4200);
     }else if(r === 'ok'){
       syncTip('已是最新云端数据', 1600);
       if(showToast) toast('已同步云端最新数据');
     }
   }catch(e){
+    CLOUD_STALE = true;
     console.warn('[cloud]', e && e.message);
     syncTip('');
     if((tries || 0) < 2){
@@ -2186,7 +2203,7 @@ async function handleAdmin(el, e){
   }
   if(a === 'pushCloud'){
     toast('正在推送到云端…');
-    try{ await ghPush(); toast('已推送，所有访客刷新即可看到'); renderAdmin(); }
+    try{ await ghPush(true); toast('已推送，所有访客刷新即可看到'); renderAdmin(); }
     catch(err){ toast(err.message || '推送失败'); }
     return;
   }
@@ -2208,6 +2225,13 @@ async function handleAdmin(el, e){
     render(false);
     toast(`已导入 ${res.products.length} 款产品、${res.cases.length} 个案例`);
     pushAfterSave();
+    if(!ghCfg().token){
+      setTimeout(()=>{
+        if(confirm('已导入到本机。\n但没填 GitHub Token，这次导入推不到云端——换设备或清缓存就看不到。\n现在去「数据」页填 Token 吗？')){
+          adminTab = 'data'; editing = null; renderAdmin();
+        }
+      }, 600);
+    }
     return;
   }
 
@@ -2268,3 +2292,4 @@ window.addEventListener('focus', ()=>{
 </script>
 </body>
 </html>
+
