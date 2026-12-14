@@ -1,7 +1,7 @@
 {
   "version": 1,
   "shop": {
-    "name": "盛阳灯具",
+    "name": "胜阳灯具",
     "en": "SHENGYANG",
     "city": "甘肃兰州",
     "tagline": "把光，布置成家的样子",
@@ -260,5 +260,5 @@
       ]
     }
   ],
-  "updatedAt": 1797221149253
+  "updatedAt": 1797221213542
 }
