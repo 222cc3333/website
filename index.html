@@ -608,12 +608,22 @@ const LS_KEY = 'shiguang_lighting_data_v1';
 let DATA = loadData();
 
 function clone(o){ return JSON.parse(JSON.stringify(o)); }
+function normalizeData(d){
+  if(!d) return d;
+  (d.products || []).forEach(p=>{ if(p && Array.isArray(p.images)) p.images = p.images.map(normImgUrl); });
+  (d.cases || []).forEach(c=>{ if(c && Array.isArray(c.images)) c.images = c.images.map(normImgUrl); });
+  if(d.shop && d.shop.hero){
+    d.shop.hero = Array.isArray(d.shop.hero) ? d.shop.hero.map(normImgUrl).join('\n')
+      : String(d.shop.hero).split(/[\n,，;]/).map(normImgUrl).join('\n');
+  }
+  return d;
+}
 function loadData(){
   try{
     const raw = localStorage.getItem(LS_KEY);
     if(raw){
       const d = JSON.parse(raw);
-      if(d && Array.isArray(d.products)) return d;
+      if(d && Array.isArray(d.products)) return normalizeData(d);
     }
   }catch(e){ console.warn('读取本地数据失败', e); }
   return clone(DEFAULT_DATA);
@@ -637,26 +647,39 @@ function toast(msg){
 const money = n => '¥' + Number(n||0).toLocaleString('zh-CN');
 const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-/* ---- 图片兜底：3 个 CDN 节点 × 带/不带随机参数，共 6 次机会 ---- */
+/* ---- 链接纠错：老数据里 qy_a2.jpg 这类小写文件名在仓库里其实是 qy_A2.jpg ---- */
+function normImgUrl(u){
+  const s = String(u||'');
+  if(!/jsdelivr|raw\.githubusercontent/.test(s)) return s;
+  return s.replace(/\/images\/([a-z0-9]+)_([a-z])(\d+)\.(jpe?g|png|webp)(?=$|[?#])/gi,
+    (m, sheet, letter, num, ext) => '/images/' + sheet + '_' + letter.toUpperCase() + num + '.' + ext.toLowerCase());
+}
+
+/* ---- 图片兜底：3 个 CDN 节点 × 带/不带随机参数 × 原名/纠错名 ---- */
 const IMG_HOSTS = ['https://gcore.jsdelivr.net','https://cdn.jsdelivr.net','https://fastly.jsdelivr.net'];
 function imgFB(img){
   if(!img || img.dataset.dead === '1') return;
   const orig = img.dataset.orig || img.getAttribute('src') || '';
   img.dataset.orig = orig;
-  const m = orig.replace(/[?#].*$/, '').match(/^https?:\/\/[^/]+(\/gh\/.+)$/);
+  const base = orig.replace(/[?#].*$/, '');
+  const m = base.match(/^https?:\/\/[^/]+(\/gh\/.+)$/);
   if(!m){ giveUp(img); return; }
+  const fixed = normImgUrl(base);
+  const m2 = fixed !== base ? fixed.match(/^https?:\/\/[^/]+(\/gh\/.+)$/) : null;
+
   const tried = (img.dataset.tried || '').split('|').filter(Boolean);
   if(!tried.length){
     const oh = IMG_HOSTS.find(h => orig.indexOf(h) === 0);
-    if(oh) tried.push(oh + '#0');
+    if(oh) tried.push(oh + '#0#o');
   }
   const combos = [];
-  IMG_HOSTS.forEach(h=>{ combos.push([h,0]); combos.push([h,1]); });
-  const hit = combos.find(([h,n]) => tried.indexOf(h + '#' + n) < 0);
+  IMG_HOSTS.forEach(h=>{ combos.push([h,0,'o',m[1]]); combos.push([h,1,'o',m[1]]); });
+  if(m2) IMG_HOSTS.forEach(h=>{ combos.push([h,0,'f',m2[1]]); combos.push([h,1,'f',m2[1]]); });
+  const hit = combos.find(([h,n,t]) => tried.indexOf(h + '#' + n + '#' + t) < 0);
   if(!hit){ giveUp(img); return; }
-  tried.push(hit[0] + '#' + hit[1]);
+  tried.push(hit[0] + '#' + hit[1] + '#' + hit[2]);
   img.dataset.tried = tried.join('|');
-  img.src = hit[0] + m[1] + (hit[1] ? (m[1].indexOf('?') >= 0 ? '&' : '?') + 'r=' + Date.now() : '');
+  img.src = hit[0] + hit[3] + (hit[1] ? (hit[3].indexOf('?') >= 0 ? '&' : '?') + 'r=' + Date.now() : '');
 }
 function giveUp(img){
   img.dataset.dead = '1';
@@ -1583,7 +1606,7 @@ async function ghPull(manual){
   const d = ok.sort((a,b)=>(b.updatedAt||0) - (a.updatedAt||0))[0];
   // 只有「店主本机有还没推上去的更新」才保留本机，其他情况一律以云端为准
   if(!manual && d.updatedAt && (DATA.updatedAt||0) > d.updatedAt && c.token) return 'local-newer';
-  DATA = d;
+  DATA = normalizeData(d);
   saveData(false);
   syncFooter();
   render(false);
@@ -1779,7 +1802,7 @@ async function parseSheet(file){
     SPEC_KEYS.forEach(k=>{ p.specs[k] = String(r[k]||'').trim(); });
     for(let n=1;n<=6;n++){
       const v = String(r['图片'+n]||'').trim();
-      if(v && /^(https?:|data:)/i.test(v)) p.images.push(v);
+      if(v && /^(https?:|data:)/i.test(v)) p.images.push(normImgUrl(v));
     }
     if(!p.images.length) p.images = [PLACEHOLDER_IMG];
     products.push(p);
@@ -1801,7 +1824,7 @@ async function parseSheet(file){
     };
     for(let n=1;n<=3;n++){
       const v = String(r['图片'+n]||'').trim();
-      if(v && /^(https?:|data:)/i.test(v)) c.images.push(v);
+      if(v && /^(https?:|data:)/i.test(v)) c.images.push(normImgUrl(v));
     }
     if(!c.images.length) c.images = [PLACEHOLDER_IMG];
     cases.push(c);
@@ -1975,7 +1998,7 @@ document.addEventListener('change', async e=>{
     try{
       const d = JSON.parse(txt);
       if(!d || !Array.isArray(d.products)) throw new Error('格式不对');
-      DATA = d;
+      DATA = normalizeData(d);
       saveData(); syncFooter(); render(false); closeAdmin(); toast('数据已导入');
     }catch(err){ toast('导入失败：文件格式不正确'); }
   }
