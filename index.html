@@ -2277,12 +2277,26 @@ async function handleAdmin(el, e){
 
 /* ==================== 启动 ==================== */
 document.getElementById('adminBtn').addEventListener('click', openAdmin);
+const HAS_LOCAL = (()=>{ try{ return !!localStorage.getItem(LS_KEY); }catch(e){ return false; } })();
 syncFooter();
-render();
+if(HAS_LOCAL || !ghCfg().repo){
+  render();
+}else{
+  // 首次来访没有本机数据：先别把示例数据亮出来，等云端拉回来再渲染
+  app.innerHTML = '<div class="sec" style="text-align:center;padding:110px 0 130px">'
+    + '<div class="eyebrow">LOADING</div>'
+    + '<h2 style="font-size:26px;font-weight:700;margin:14px 0 10px">正在读取云端产品数据…</h2>'
+    + '<p style="color:var(--muted);font-size:15px">699 款产品首次加载需要几秒，请稍候</p></div>';
+}
 
 (async ()=>{
   if(!ghCfg().repo) return;
-  await bootSync(true);
+  try{ await bootSync(true); }catch(e){}
+  // 首访且没拉到云端数据时，别一直停在加载态：用现有数据渲染出来，并提示同步失败
+  if(!HAS_LOCAL){
+    render();
+    if(CLOUD_STALE) syncTip('云端读取失败，正在重试…', 4200);
+  }
 })();
 
 /* 切回这个标签页时再拉一次，多设备改动立刻可见 */
