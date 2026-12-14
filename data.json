@@ -197,6 +197,50 @@
         "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/R4PYbOiafo6Uf5xVQoycz7pBnyh",
         "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Xv2ubZqn8o5RzFxfCnFcuTBCnkb"
       ]
+    },
+    {
+      "id": "p1797221313207_0",
+      "name": "a",
+      "cat": "american",
+      "isNew": false,
+      "isSale": false,
+      "price": 2680,
+      "oldPrice": 0,
+      "desc": "S形全铜灯臂，八只棉麻布罩，适合3.2米以上挑高客厅",
+      "specs": {
+        "系列名称": "美式经典 · 庄园",
+        "类型": "吊灯",
+        "尺寸": "Φ800×H650mm",
+        "灯罩": "棉麻布罩×8",
+        "面积": "20-30㎡",
+        "颜色": "做旧黄铜+米白",
+        "材质": "全铜+棉麻"
+      },
+      "images": [
+        "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22900%22%20height%3D%22675%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23efe9e0%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-size%3D%2230%22%20fill%3D%22%23b3a695%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%3E%E5%BE%85%E8%A1%A5%E5%85%85%E4%BA%A7%E5%93%81%E5%9B%BE%3C%2Ftext%3E%3C%2Fsvg%3E"
+      ]
+    },
+    {
+      "id": "p1797221313208_1",
+      "name": "b",
+      "cat": "neochinese",
+      "isNew": true,
+      "isSale": false,
+      "price": 1280,
+      "oldPrice": 1580,
+      "desc": "层高2.7米左右的卧室茶室都能用",
+      "specs": {
+        "系列名称": "新中式 · 云山",
+        "类型": "吸顶灯",
+        "尺寸": "Φ600×H160mm",
+        "灯罩": "雪花白云石",
+        "面积": "12-18㎡",
+        "颜色": "胡桃木色+云白",
+        "材质": "北美黑胡桃+云石"
+      },
+      "images": [
+        "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22900%22%20height%3D%22675%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23efe9e0%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-size%3D%2230%22%20fill%3D%22%23b3a695%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%3E%E5%BE%85%E8%A1%A5%E5%85%85%E4%BA%A7%E5%93%81%E5%9B%BE%3C%2Ftext%3E%3C%2Fsvg%3E"
+      ]
     }
   ],
   "cases": [
@@ -258,7 +302,22 @@
         "引力 · 几何环形 LED 吊灯",
         "织野 · 手工藤编餐吊灯"
       ]
+    },
+    {
+      "id": "c1797221313208_0",
+      "title": "金桥花园 · 美式客厅",
+      "style": "美式经典",
+      "area": "45㎡",
+      "layout": "别墅一层",
+      "desc": "3.4米挑高客厅，八头吊灯做主光",
+      "use": [
+        "庄园 · 全铜八头布罩吊灯",
+        "星穹 · 黄铜水晶烛台吊灯"
+      ],
+      "images": [
+        "https://…/1.jpg"
+      ]
     }
   ],
-  "updatedAt": 1797221213542
+  "updatedAt": 1797221317790
 }
