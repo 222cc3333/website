@@ -1592,6 +1592,7 @@ function dataUrls(c){
   const t = Date.now(); // 防 CDN 缓存，保证进站就拿到最新
   return [
     { u:`https://api.github.com/repos/${c.repo}/contents/${c.path}?ref=${encodeURIComponent(c.branch)}&t=${t}`, kind:'apiB64' },
+    { u:`https://cdn.jsdelivr.net/gh/${c.repo}@${c.branch}/${c.path}?t=${t}`, kind:'json' },
     { u:`https://gcore.jsdelivr.net/gh/${c.repo}@${c.branch}/${c.path}?t=${t}`, kind:'json' },
     { u:`https://raw.githubusercontent.com/${c.repo}/${c.branch}/${c.path}?t=${t}`, kind:'json' }
   ];
@@ -1626,21 +1627,27 @@ function b64(str){
 async function ghPull(manual){
   const c = ghCfg();
   if(!c.repo){ if(manual) toast('先填仓库名，格式：你的用户名/仓库名'); return false; }
-  // 三个数据源并发：谁先回就用谁，最多等 3 秒（raw.githubusercontent 在国内常常超时，不陪它等）
+  // 多个数据源并发：拿到比本机新的就用，最多等 4.5 秒（raw.githubusercontent 在国内常常超时，不陪它等）
   const got = await new Promise(resolve=>{
     const hits = [];
-    let done = 0;
-    const finish = ()=>resolve(hits.slice());
+    let done = 0, settled = false;
+    const finish = ()=>{ if(settled) return; settled = true; resolve(hits.slice()); };
     dataUrls(c).forEach(o=>{
       fetchJson(o.u, 8000, o.kind)
-        .then(d=>{ if(d && Array.isArray(d.products)) hits.push(d); })
+        .then(d=>{
+          if(d && Array.isArray(d.products)){
+            hits.push(d);
+            // 已经拿到不比本机旧的云端数据，不必再等其他源
+            if(!manual && (d.updatedAt||0) >= (DATA.updatedAt||0)) setTimeout(finish, 350);
+          }
+        })
         .catch(()=>{})
         .finally(()=>{ done++; if(done === dataUrls(c).length) finish(); });
     });
-    setTimeout(finish, manual ? 8000 : 3000);
+    setTimeout(finish, manual ? 8000 : 4500);
   });
   const ok = got.filter(d=>d && Array.isArray(d.products));
-  if(!ok.length){ CLOUD_LAST_ERR = new Date().toLocaleString('zh-CN') + ' 三个数据源都没取到 ' + c.path; throw new Error('云端读取失败：检查仓库名、分支和文件名是否正确，或稍后重试'); }
+  if(!ok.length){ CLOUD_LAST_ERR = new Date().toLocaleString('zh-CN') + ' 所有数据源都没取到 ' + c.path; throw new Error('云端读取失败：检查仓库名、分支和文件名是否正确，或稍后重试'); }
   CLOUD_LAST_ERR = '';
   CLOUD_STALE = false;
   const d = ok.sort((a,b)=>(b.updatedAt||0) - (a.updatedAt||0))[0];
@@ -1685,6 +1692,8 @@ async function ghPush(interactive){
     if(p.status === 404) msg = '仓库或路径不存在';
     throw new Error('推送失败：' + msg);
   }
+  // 顺手清一次 jsDelivr 缓存，让其他设备/访客刷新就能看到刚推的数据
+  try{ fetch('https://purge.jsdelivr.net/gh/' + c.repo + '@' + c.branch + '/' + c.path, {cache:'no-store'}).catch(()=>{}); }catch(e){}
   return true;
 }
 function cloudStatusHTML(){
