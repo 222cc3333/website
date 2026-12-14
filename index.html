@@ -273,6 +273,10 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
 /* ===== toast ===== */
 .toast{position:fixed;left:50%;bottom:38px;transform:translate(-50%,20px);background:rgba(28,24,21,.94);color:#fff;font-size:13px;padding:11px 20px;border-radius:999px;opacity:0;transition:.3s;z-index:200;pointer-events:none}
 .toast.on{opacity:1;transform:translate(-50%,0)}
+.cloud-tip{position:fixed;right:16px;bottom:16px;background:rgba(28,24,21,.86);color:#fff;font-size:12.5px;
+  letter-spacing:.04em;padding:8px 15px;border-radius:999px;z-index:180;opacity:0;transform:translateY(8px);
+  transition:.3s;pointer-events:none}
+.cloud-tip.on{opacity:1;transform:translateY(0)}
 
 /* ===== responsive ===== */
 @media(max-width:1024px){
@@ -1504,9 +1508,21 @@ function b64(str){
 async function ghPull(manual){
   const c = ghCfg();
   if(!c.repo){ if(manual) toast('先填仓库名，格式：你的用户名/仓库名'); return false; }
-  const list = await Promise.all(dataUrls(c).map(o=>fetchJson(o.u, 9000, o.kind).catch(()=>null)));
-  const ok = list.filter(d=>d && Array.isArray(d.products));
-  if(!ok.length){ CLOUD_LAST_ERR = new Date().toLocaleString('zh-CN') + ' 两个数据源都没取到 ' + c.path; throw new Error('云端读取失败：检查仓库名、分支和文件名是否正确，或稍后重试'); }
+  // 三个数据源并发：谁先回就用谁，最多等 3 秒（raw.githubusercontent 在国内常常超时，不陪它等）
+  const got = await new Promise(resolve=>{
+    const hits = [];
+    let done = 0;
+    const finish = ()=>resolve(hits.slice());
+    dataUrls(c).forEach(o=>{
+      fetchJson(o.u, 8000, o.kind)
+        .then(d=>{ if(d && Array.isArray(d.products)) hits.push(d); })
+        .catch(()=>{})
+        .finally(()=>{ done++; if(done === dataUrls(c).length) finish(); });
+    });
+    setTimeout(finish, manual ? 8000 : 3000);
+  });
+  const ok = got.filter(d=>d && Array.isArray(d.products));
+  if(!ok.length){ CLOUD_LAST_ERR = new Date().toLocaleString('zh-CN') + ' 三个数据源都没取到 ' + c.path; throw new Error('云端读取失败：检查仓库名、分支和文件名是否正确，或稍后重试'); }
   CLOUD_LAST_ERR = '';
   const d = ok.sort((a,b)=>(b.updatedAt||0) - (a.updatedAt||0))[0];
   // 只有「店主本机有还没推上去的更新」才保留本机，其他情况一律以云端为准
@@ -1570,18 +1586,40 @@ async function pushAfterSave(){
 }
 
 /* ---- 进站即拉取：加载时、回到页面时都对齐云端 ---- */
+function syncTip(text, ms){
+  if(!text){
+    const old = document.getElementById('cloudTip');
+    if(old) old.classList.remove('on');
+    return;
+  }
+  let el = document.getElementById('cloudTip');
+  if(!el){
+    el = document.createElement('div');
+    el.id = 'cloudTip';
+    el.className = 'cloud-tip';
+    document.body.appendChild(el);
+  }
+  el.textContent = text;
+  el.classList.add('on');
+  clearTimeout(syncTip.timer);
+  syncTip.timer = setTimeout(()=>el.classList.remove('on'), ms || 4000);
+}
+
 async function bootSync(showToast, tries){
   if(!ghCfg().repo) return;
+  if(!tries) syncTip('正在同步云端数据…', 5000);
   try{
     const r = await ghPull(false);
     if(r === 'local-newer'){
       const c = ghCfg();
-      if(c.token){ await ghPush(); if(showToast) toast('本机内容较新，已自动推到云端'); }
-    }else if(r === 'ok' && showToast){
-      toast('已同步云端最新数据');
+      if(c.token){ await ghPush(); syncTip('本机较新，已推到云端', 2200); }
+    }else if(r === 'ok'){
+      syncTip('已是最新云端数据', 1600);
+      if(showToast) toast('已同步云端最新数据');
     }
   }catch(e){
     console.warn('[cloud]', e && e.message);
+    syncTip('');
     if((tries || 0) < 2){
       setTimeout(()=>{ bootSync(false, (tries || 0) + 1).catch(()=>{}); }, 4000); // 最多重试两次
     }
