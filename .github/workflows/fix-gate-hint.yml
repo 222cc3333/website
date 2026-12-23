@@ -1,0 +1,36 @@
+name: fix-gate-hint
+on:
+  push:
+    paths:
+      - '.github/workflows/fix-gate-hint.yml'
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replace hint text
+        run: |
+          python3 - <<'PY'
+          p = 'index.html'
+          data = open(p, 'rb').read()
+          pairs = [
+              ('<p>输入管理口令进入 · 默认 8888</p>', '<p>输入管理口令进入</p>'),
+              ("toast('口令不对，默认口令是 8888')", "toast('口令不对，请重新输入')"),
+          ]
+          for old, new in pairs:
+              data = data.replace(old.encode('utf-8'), new.encode('utf-8'))
+          open(p, 'wb').write(data)
+          PY
+          git diff --stat
+      - name: Commit and push
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "no change"; exit 0
+          fi
+          git config user.name "doubao-bot"
+          git config user.email "doubao-bot@users.noreply.github.com"
+          git add index.html
+          git commit -m "内容管理口令提示：去掉默认 8888 字样"
+          git push
