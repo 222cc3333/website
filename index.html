@@ -1403,7 +1403,7 @@ function openAdmin(){
   <div class="admin gate">
     <div class="gate-panel">
       <h3 class="serif">内容管理</h3>
-      <p>输入管理口令进入 · 默认 8888</p>
+      <p>输入管理口令进入</p>
       <input type="password" id="gateInput" placeholder="管理口令" autocomplete="off">
       <div class="gate-row">
         <button class="btn btn-primary sm" data-aact="gateOk">进入管理</button>
@@ -2087,7 +2087,7 @@ async function handleAdmin(el, e){
   if(a === 'gateOk'){
     const inp = document.getElementById('gateInput');
     if(inp && inp.value.trim() === '8888'){ renderAdmin(); }
-    else toast('口令不对，默认口令是 8888');
+    else toast('口令不对，请重新输入');
     return;
   }
 
